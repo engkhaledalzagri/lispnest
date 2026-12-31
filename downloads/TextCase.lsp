@@ -1,6 +1,7 @@
 ;;; =====================================================================
 ;;; TextCase.lsp - Change TEXT / MTEXT case (Upper / Lower / Title)
 ;;; LispNest free AutoLISP utility | AutoCAD 2018+ (Windows)
+;;; Version : 1.0.0
 ;;; Command : TCASE
 ;;; Usage   : Type TCASE, choose Upper, Lower or Title, then select
 ;;;           TEXT / MTEXT objects. Only the letter case changes.
