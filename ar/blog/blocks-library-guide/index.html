@@ -14,7 +14,7 @@
 <meta property="og:title" content="بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة | CAD Lisp">
 <meta property="og:description" content="الوحدات وانضباط طبقة صفر والتسمية والخصائص وأوراق المعاينة: كيفية بناء مكتبة بلوكات يستخدمها مكتبك كله دون مفاجآت.">
 <meta property="og:url" content="https://cadlisps.netlify.app/ar/blog/blocks-library-guide/">
-<meta property="og:image" content="https://cadlisps.netlify.app/assets/og-cover.svg">
+<meta property="og:image" content="https://cadlisps.netlify.app/assets/covers/blocks-library-guide.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -102,7 +103,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 .card .meta{color:var(--muted);font-size:.88rem;margin:0}
 @media(max-width:820px){.prod{grid-template-columns:1fr}.hero h1{font-size:2rem}nav.main{margin-inline-start:0}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة", "description": "الوحدات وانضباط طبقة صفر والتسمية والخصائص وأوراق المعاينة: كيفية بناء مكتبة بلوكات يستخدمها مكتبك كله دون مفاجآت.", "author": {"@type": "Organization", "name": "CAD Lisp"}, "datePublished": "2027-01-01", "inLanguage": "ar", "mainEntityOfPage": "https://cadlisps.netlify.app/ar/blog/blocks-library-guide/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة", "description": "الوحدات وانضباط طبقة صفر والتسمية والخصائص وأوراق المعاينة: كيفية بناء مكتبة بلوكات يستخدمها مكتبك كله دون مفاجآت.", "author": {"@type": "Organization", "name": "CAD Lisp"}, "datePublished": "2027-01-01", "inLanguage": "ar", "mainEntityOfPage": "https://cadlisps.netlify.app/ar/blog/blocks-library-guide/", "image": "https://cadlisps.netlify.app/assets/covers/blocks-library-guide.webp"}</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>ليسبات وبلوكات ومخططات أوتوكاد مجانية ومدفوعة — موارد جديدة بانتظام</span><span class="cmd">Command: <b>KDIM</b></span></div></div>
@@ -115,7 +116,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <a class="cartbtn" href="/ar/cart/">السلة (<span class="cartcount">0</span>)</a>
 </nav></div></header>
 <div class="wrap"><p class="crumbs"><a href="/ar/">الرئيسية</a> &rsaquo; <a href="/ar/blog/">الشروحات</a> &rsaquo; بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة</p></div>
-<div class="wrap"><article class="post"><h1>بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة</h1>
+<div class="wrap"><article class="post"><h1>بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة</h1><div class="cover"><img src="/assets/covers/blocks-library-guide.webp" alt="بناء مكتبة بلوكات أوتوكاد نظيفة تبقى منظمة" width="640" height="640"></div>
 <p class="ar">بناء مكتبة بلوكات نظيفة: الوحدات، طبقة صفر، التسمية، الخصائص، وورقة المعاينة، حتى يستخدمها فريقك دون مفاجآت.</p><h2>الوحدات أولاً دائماً</h2><p>قرر أن الوحدة الواحدة تساوي متراً واحداً واضبط وحدات البلوك وفقاً لذلك. معظم آلام مكتبات البلوكات يأتي من خلط بلوكات بالمليمتر في مخططات بالمتر، فيُدرج باب أكبر ألف مرة. مكتبة مرسومة بالمتر تُدرج في مخطط بالمتر لا تحتاج أي تفكير في المقياس.</p><h2>ارسم على طبقة صفر واللون ByLayer</h2><p>الهندسة داخل البلوك يجب أن تجلس على طبقة صفر بلون ونوع خط مضبوطين على ByLayer. عندها يأخذ البلوك طبقة الإدراج، فتأخذ الأبواب لون طبقة الأبواب وسماكتها تلقائياً. البلوكات المرسومة على طبقات مسماة تجرّ تلك الطبقات إلى كل مخطط يستخدمها.</p><div class="adslot" aria-label="إعلان">إعلان</div><h2>أسماء ترتب نفسها</h2><p>سمِّ البلوكات بالفئة والمقاس: DOOR-80 وDOOR-100 وWINDOW-120 وWC-WALLHUNG. مرتبة أبجدياً تُقرأ المكتبة ككتالوج، وأدوات العدّ تعرض كميات تستطيع جدولتها مباشرة. تجنب أسماء مثل block1 أو New Block (2) — لا تُعدّ ولا تُبحث.</p><h2>الخصائص لكل ما تجدوله</h2><p>فقاعات المحاور وبطاقات الأبواب وتسميات الغرف يجب أن تحمل خصائص Attributes، فتكون القيمة بيانات لا نصاً سائباً. بيانات الخصائص تُعدّ وتُستخرج وتُفحص؛ النص السائب يُقرأ بالعين فقط.</p><h2>ورقة معاينة لكل فئة</h2><p>أدرج كل بلوك مرة في شبكة مسماة داخل ملف المكتبة. من يفتح الملف يرى بالضبط ما فيه قبل إدراج أي شيء، والورقة نفسها تصبح صورة الكتالوج. كل حزم بلوكات CAD Lisp تُشحن بهذه الطريقة.</p>
 <p><a href="/ar/lisp/free/">نزّل ليسبات مجانية</a> · <a href="/ar/shop/">تصفح المتجر</a></p>
 </article></div>

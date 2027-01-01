@@ -14,7 +14,7 @@
 <meta property="og:title" content="كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد | CAD Lisp">
 <meta property="og:description" content="أغلق حدود الغرف، سمِّ كل مساحة بالمتر المربع، أضف المحيطات للوزرات والتشطيبات، وتجنب فخ البوليلاين المفتوح الذي يفسد مجاميع المساحات بصمت.">
 <meta property="og:url" content="https://cadlisps.netlify.app/ar/blog/measure-room-areas-autocad/">
-<meta property="og:image" content="https://cadlisps.netlify.app/assets/og-cover.svg">
+<meta property="og:image" content="https://cadlisps.netlify.app/assets/covers/measure-room-areas-autocad.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -102,7 +103,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 .card .meta{color:var(--muted);font-size:.88rem;margin:0}
 @media(max-width:820px){.prod{grid-template-columns:1fr}.hero h1{font-size:2rem}nav.main{margin-inline-start:0}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد", "description": "أغلق حدود الغرف، سمِّ كل مساحة بالمتر المربع، أضف المحيطات للوزرات والتشطيبات، وتجنب فخ البوليلاين المفتوح الذي يفسد مجاميع المساحات بصمت.", "author": {"@type": "Organization", "name": "CAD Lisp"}, "datePublished": "2027-01-01", "inLanguage": "ar", "mainEntityOfPage": "https://cadlisps.netlify.app/ar/blog/measure-room-areas-autocad/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد", "description": "أغلق حدود الغرف، سمِّ كل مساحة بالمتر المربع، أضف المحيطات للوزرات والتشطيبات، وتجنب فخ البوليلاين المفتوح الذي يفسد مجاميع المساحات بصمت.", "author": {"@type": "Organization", "name": "CAD Lisp"}, "datePublished": "2027-01-01", "inLanguage": "ar", "mainEntityOfPage": "https://cadlisps.netlify.app/ar/blog/measure-room-areas-autocad/", "image": "https://cadlisps.netlify.app/assets/covers/measure-room-areas-autocad.webp"}</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>ليسبات وبلوكات ومخططات أوتوكاد مجانية ومدفوعة — موارد جديدة بانتظام</span><span class="cmd">Command: <b>KDIM</b></span></div></div>
@@ -115,7 +116,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <a class="cartbtn" href="/ar/cart/">السلة (<span class="cartcount">0</span>)</a>
 </nav></div></header>
 <div class="wrap"><p class="crumbs"><a href="/ar/">الرئيسية</a> &rsaquo; <a href="/ar/blog/">الشروحات</a> &rsaquo; كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد</p></div>
-<div class="wrap"><article class="post"><h1>كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد</h1>
+<div class="wrap"><article class="post"><h1>كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد</h1><div class="cover"><img src="/assets/covers/measure-room-areas-autocad.webp" alt="كيفية قياس وتسمية مساحات الغرف في برنامج أوتوكاد" width="640" height="640"></div>
 <p class="ar">أغلق حدود الغرف، سمِّ مساحة كل غرفة بالمتر المربع، وأضف المحيط لحساب الوزرات والتشطيبات، وتجنب فخ البوليلاين المفتوح.</p><h2>ابدأ بحدود مغلقة</h2><p>قياس المساحة لا يكون صادقاً إلا بصدق الحدّ خلفه. محيط غرفة مرسوم بخطوط منفصلة، أو بوليلاين يبدو مغلقاً وليس كذلك، سيرفض إعطاء مساحة أو يعطي مساحة خاطئة. قبل القياس أغلق كل حدّ: حدّد محيطات الغرف وشغّل PolyClose الذي يغلق البوليلاينات الخفيفة المفتوحة دفعة واحدة ويبلّغ عن أي عنصر تخطاه.</p><h2>سمِّ المساحة حيث يقرؤها الناس</h2><p>بعد إغلاق الحدود، اختر كل غرفة وضع تسميتها داخلها. يكتب AreaLabel المساحة بالمتر المربع مفترضاً أن وحدات رسمك بالمتر، فتحقق من الوحدات أولاً — مخطط بالمليمتر يُسمّى بالمتر خطأه مليون ضعف. اضبط TEXTSIZE على ارتفاع التسمية قبل البدء لأن التسمية تتبعه.</p><div class="adslot" aria-label="إعلان">إعلان</div><h2>المحيط كمية أيضاً</h2><p>فعّل سطر المحيط فيعرض الاختيار نفسه طول الحدّ أيضاً. المحيط يحكم الوزرات وتشطيبات الجدران والكرانيش وحواف الدهان، فجولة واحدة حول المخطط تعطيك مساحة الأرضية وطول الجدار لكل غرفة.</p><h2>تحقق من غرفة واحدة يدوياً</h2><p>أياً كانت الأداة، تحقق من غرفة واحدة بحساب يدوي أو بأمر AREA المدمج قبل الوثوق بالمجموعة. غرفة 4×3 متر يجب أن تقرأ 12.00 متراً مربعاً ومحيطها 14.00 متراً. هذا الفحص الذي يستغرق ثلاثين ثانية هو ما يفرّق مخططاً مقاساً عن مخطط مزيّن.</p><h2>اجعل التسميات بيانات لا زخرفة</h2><p>تسميات المساحة كنص عادي تتقادم عند تغيّر التصميم. أعد التسمية بعد أي تحريك للجدران واحذف التسميات القديمة في الجولة نفسها. للجداول التي يجب أن تبقى حية استخدم الحقول أو أداة حصر — وتحقّق يدوياً من غرفة واحدة رغم ذلك.</p>
 <p><a href="/ar/lisp/free/">نزّل ليسبات مجانية</a> · <a href="/ar/shop/">تصفح المتجر</a></p>
 </article></div>
