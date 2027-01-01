@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plot Numbering Along a Guide Line (PLOTNUM) | CAD Lisp</title>
+<meta name="description" content="يرقّم مضلّعات قطع الأراضي أو الغرف المغلقة بتسميات ذات بادئة مثل L01 وL02، بالترتيب الذي يمرّ به خط متعدد إرشادي مفتوح مرسوم يدوياً عبرها.">
+<link rel="canonical" href="https://cad-lisp.netlify.app/ar/library/plotnum-number-plots-along-guide-line/">
+<link rel="alternate" hreflang="en" href="https://cad-lisp.netlify.app/library/plotnum-number-plots-along-guide-line/">
+<link rel="alternate" hreflang="ar" href="https://cad-lisp.netlify.app/ar/library/plotnum-number-plots-along-guide-line/">
+<link rel="alternate" hreflang="x-default" href="https://cad-lisp.netlify.app/library/plotnum-number-plots-along-guide-line/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CAD Lisp">
+<meta property="og:title" content="Plot Numbering Along a Guide Line (PLOTNUM) | CAD Lisp">
+<meta property="og:description" content="يرقّم مضلّعات قطع الأراضي أو الغرف المغلقة بتسميات ذات بادئة مثل L01 وL02، بالترتيب الذي يمرّ به خط متعدد إرشادي مفتوح مرسوم يدوياً عبرها.">
+<meta property="og:url" content="https://cad-lisp.netlify.app/ar/library/plotnum-number-plots-along-guide-line/">
+<meta property="og:image" content="https://cad-lisp.netlify.app/assets/og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="google-site-verification" content="Pv5XbXs0NkrM-lBzc4AAqvVthU2LfZzAeCZ1w4FFmiw">
+<meta name="google-adsense-account" content="ca-pub-7511115833815306">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7511115833815306" crossorigin="anonymous"></script>
+<style>
+:root{--navy:#011936;--blue:#0d6463;--cyan:#1c7572;--amber:#F9DC5C;--red:#ED254E;--mint:#C2EABD;--bg:#f7f8f5;--card:#fff;--ink:#011936;--muted:#51606e;--line:#dde3da;--green:#0d6463}
+*{box-sizing:border-box}body{margin:0;font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3,.logo{font-family:'Space Grotesk','DM Sans',system-ui,sans-serif}
+code,.cmd,.cmdline{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--navy);color:#d8e6f2;font-size:.9rem;border-bottom:3px solid var(--amber)}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+header.site{background:var(--navy);color:#fff}
+header.site .wrap{display:flex;align-items:center;gap:28px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;font-size:1.7rem;font-weight:700;letter-spacing:.3px}
+.logo:hover{text-decoration:none}.logo .mark{width:44px;height:44px;border:2px solid var(--amber);border-radius:10px;display:grid;place-items:center;color:var(--amber)}
+.logo small{display:block;font-size:.72rem;font-weight:600;color:var(--mint);letter-spacing:1.6px;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+nav.main{display:flex;gap:20px;flex-wrap:wrap;margin-inline-start:auto;align-items:center}
+nav.main a{color:#e8f3fc;font-weight:600}nav.main a:hover{color:var(--amber);text-decoration:none}
+.cartbtn{background:var(--amber);color:var(--navy)!important;padding:8px 16px;border-radius:999px;font-weight:800}
+.langswitch{border:1.5px solid var(--mint);color:var(--mint)!important;padding:6px 14px;border-radius:999px;font-weight:700}
+.langswitch:hover{background:var(--mint);color:var(--navy)!important;text-decoration:none}
+.hero{background:linear-gradient(135deg,#011936 0%,#06304d 60%,#0d6463 100%);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(194,234,189,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(194,234,189,.08) 1px,transparent 1px);background-size:36px 36px}
+.hero .wrap{position:relative;padding:64px 20px 56px}
+.hero h1{font-size:2.6rem;line-height:1.2;margin:0 0 14px;max-width:760px}
+.hero p{font-size:1.15rem;color:#d7e9f7;max-width:720px;margin:0 0 26px}
+.cmdline{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(249,220,92,.5);border-radius:10px;padding:10px 16px;color:var(--mint);font-size:.95rem;margin:0 0 26px;direction:ltr;text-align:left}
+.cmdline b{color:var(--amber);font-weight:600}
+.cmd{display:inline-block;background:var(--navy);color:var(--amber);border-radius:6px;padding:2px 10px;font-size:.82rem;font-weight:600;direction:ltr}
+.btn{display:inline-block;background:var(--amber);color:var(--navy);font-weight:800;padding:13px 26px;border-radius:10px;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{text-decoration:none;filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55);margin-inline-start:10px}
+.btn.blue{background:var(--blue);color:#fff}.btn.green{background:var(--green);color:#fff}
+.btn.small{padding:9px 18px;font-size:.95rem}
+section.block{padding:44px 0 8px}
+h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
+.card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
+.card .cover .ic{width:54px;height:54px}
+.card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
+.price{font-size:1.35rem;font-weight:800}.price.free{color:var(--green)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.catcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.catcard .ic{width:40px;height:40px;color:var(--blue)}
+.catcard h3{margin:10px 0 6px}.catcard p{color:var(--muted);margin:0 0 14px}
+.pill{display:inline-block;border:1.5px solid var(--blue);border-radius:999px;padding:6px 16px;font-weight:700;margin-inline-end:8px}
+.pill:hover{background:var(--blue);color:#fff;text-decoration:none}
+.adslot{margin:34px auto;max-width:970px;min-height:90px;border:1.5px dashed #b9cadd;border-radius:12px;display:grid;place-items:center;color:#8aa2ba;font-size:.85rem;background:#eef4fa;text-align:center;padding:12px}
+article.post,.page{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:34px;margin:34px 0}
+article.post h1,.page h1{margin-top:0;line-height:1.3}
+article.post h2{margin-top:28px}
+.ar{color:var(--muted)}
+.crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
+.prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
+.prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover .ic{width:96px;height:96px}
+.side .price{font-size:2rem}
+.spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
+ul.feat{padding-inline-start:20px}ul.feat li{margin:6px 0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.filters button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;color:var(--ink);font-family:inherit}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.search{width:100%;max-width:520px;padding:13px 18px;border:1.5px solid var(--line);border-radius:12px;font-size:1rem;margin:0 0 18px;font-family:inherit}
+form.order{display:grid;gap:14px;max-width:640px}
+form.order label{font-weight:700}
+form.order input,form.order textarea,form.order select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit}
+footer.site{background:var(--navy);color:#d8e6f2;margin-top:56px}
+footer.site .wrap{padding:40px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer.site a{color:#e8f3fc;display:block;margin:6px 0}
+footer.site h4{color:#fff;margin:0 0 12px}
+.legal{border-top:1px solid rgba(255,255,255,.15);font-size:.85rem;color:#9db8d2}
+.legal .wrap{padding:16px 20px;display:block}
+.toast{position:fixed;bottom:22px;inset-inline-end:22px;background:var(--navy);color:#fff;padding:14px 20px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.25);display:none;z-index:50}
+.notice{background:#fff8e1;border:1.5px solid var(--amber);border-radius:12px;padding:16px 18px}
+.card .meta{color:var(--muted);font-size:.88rem;margin:0}
+@media(max-width:820px){.prod{grid-template-columns:1fr}.hero h1{font-size:2rem}nav.main{margin-inline-start:0}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Plot Numbering Along a Guide Line (PLOTNUM)", "description": "يرقّم مضلّعات قطع الأراضي أو الغرف المغلقة بتسميات ذات بادئة مثل L01 وL02، بالترتيب الذي يمرّ به خط متعدد إرشادي مفتوح مرسوم يدوياً عبرها.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "author": {"@type": "Person", "name": "Vijay (vjspab)"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://cad-lisp.netlify.app/downloads/plotnum-number-plots-along-guide-line.zip", "url": "https://cad-lisp.netlify.app/ar/library/plotnum-number-plots-along-guide-line/", "inLanguage": "ar", "license": "https://opensource.org/licenses/MIT"}</script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>ليسبات وبلوكات ومخططات أوتوكاد مجانية ومدفوعة — موارد جديدة بانتظام</span><span class="cmd">Command: <b>KDIM</b></span></div></div>
+<header class="site"><div class="wrap">
+<a class="logo" href="/ar/"><span class="mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span>CAD Lisp<small>متجر موارد أوتوكاد</small></span></a>
+<nav class="main">
+<a href="/ar/shop/">المتجر</a><a href="/ar/library/">المكتبة</a><a href="/ar/blocks-library/">مكتبة البلوكات</a><a href="/ar/lisp/">LISP</a><a href="/ar/blocks/">بلوكات</a><a href="/ar/plans/">مخططات</a>
+<a href="/ar/blog/">الشروحات</a><a href="/ar/about/">من نحن</a><a href="/ar/contact/">اتصل بنا</a>
+<a class="langswitch" href="/library/plotnum-number-plots-along-guide-line/" hreflang="en">EN</a>
+<a class="cartbtn" href="/ar/cart/">السلة (<span class="cartcount">0</span>)</a>
+</nav></div></header>
+<div class="wrap"><p class="crumbs"><a href="/ar/">الرئيسية</a> &rsaquo; <a href="/ar/library/">المكتبة</a> &rsaquo; Plot Numbering Along a Guide Line (PLOTNUM)</p></div>
+<div class="wrap"><div class="prod">
+<div class="main"><div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<h1>Plot Numbering Along a Guide Line (PLOTNUM)</h1>
+<div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
+<h2>ماذا تفعل الأداة</h2><p>يرقّم مضلّعات قطع الأراضي أو الغرف المغلقة بتسميات ذات بادئة مثل L01 وL02، بالترتيب الذي يمرّ به خط متعدد إرشادي مفتوح مرسوم يدوياً عبرها.</p><p class="ar" dir="ltr" lang="en">Numbers closed plot or room polygons with prefixed labels such as L01, L02 in the order a hand-drawn open guide polyline passes through them.</p>
+<h2>التثبيت والاستخدام</h2><p>نزّل حزمة ZIP وفك ضغطها في مجلد دائم، ثم اكتب APPLOAD في أوتوكاد واختر ملف أو ملفات <code>PlotNumbering.lsp</code> واضغط Load (وأضفها إلى Startup Suite للتحميل التلقائي)، ثم اكتب الأمر: PlotNum. جرّب أولاً على نسخة من رسمك.</p>
+<h2>النسبة والترخيص</h2><p class="notice">هذه أداة مفتوحة المصدر من طرف ثالث، عمل أصلي للمؤلف <b>Vijay (vjspab)</b>، أعيد توزيعها هنا دون تعديل بموجب ترخيص <a href="https://opensource.org/licenses/MIT" rel="noopener" target="_blank">MIT</a>؛ نص الترخيص الكامل داخل الحزمة في ملف LICENSE.txt. حقوق النشر تبقى للمؤلف، والأداة مقدَّمة كما هي دون أي ضمان من CAD Lisp. اختبرها على نسخة من رسمك قبل أي استخدام إنتاجي واحتفظ بنسخك الاحتياطية.</p>
+<p><a href="/ar/library/">&larr; عودة إلى مكتبة المجتمع</a></p></div>
+<aside class="side"><span class="price free">مجاني</span>
+<p><a class="btn green" href="/downloads/plotnum-number-plots-along-guide-line.zip" download>تنزيل الحزمة المجانية ZIP</a></p>
+<p class="ar">تنزيل مجاني دون حساب. الحزمة ZIP تحتوي الملف الأصلي دون تعديل وملف LICENSE.txt وشرحاً بالإنجليزية والعربية.</p>
+<table class="spec"><tr><td>المؤلف</td><td>Vijay (vjspab)</td></tr><tr><td>الترخيص</td><td><a href="https://opensource.org/licenses/MIT" rel="noopener" target="_blank">MIT</a></td></tr><tr><td>التصنيف</td><td>أدوات النصوص</td></tr><tr><td>الأمر / الأوامر</td><td><span class="cmd">PlotNum</span></td></tr><tr><td>الملفات</td><td>PlotNumbering.lsp</td></tr><tr><td>المتطلبات</td><td>AutoCAD (full version, not LT). Uses ActiveX (vla/vlax), so it should also run in Visual LISP-compatible programs such as BricsCAD.</td></tr><tr><td>المصدر (مستودع المؤلف)</td><td><a href="https://github.com/vjspab/autocad-lisp-toolkit/tree/c244555256b43e9ad1e6b1f39a655aaf398ed129" rel="noopener" target="_blank">GitHub</a></td></tr><tr><td>صفحة الأداة في eplisp</td><td><a href="https://eplisp.com/en/lisp/plotnum-number-plots-along-guide-line/" rel="noopener" target="_blank">eplisp.com</a></td></tr></table></aside>
+</div></div>
+<div class="wrap"><div class="adslot" aria-label="إعلان">إعلان</div></div>
+<footer class="site"><div class="wrap">
+<div><h4>CAD Lisp</h4><p>ليسبات AutoLISP أصلية ومكتبات بلوكات ومخططات قابلة للتعديل للمهندسين والمعماريين ورسامي الكاد.</p></div>
+<div><h4>المتجر</h4><a href="/ar/lisp/free/">ليسبات مجانية</a><a href="/ar/lisp/premium/">إضافات ليسب مدفوعة</a><a href="/ar/blocks/free/">بلوكات مجانية</a><a href="/ar/blocks/premium/">بلوكات مدفوعة</a><a href="/ar/plans/free/">مخططات مجانية</a><a href="/ar/plans/premium/">مخططات مدفوعة</a></div>
+<div><h4>تعلّم</h4><a href="/ar/blog/">الشروحات</a><a href="/ar/faq/">الأسئلة الشائعة</a><a href="/ar/about/">من نحن — CAD Lisp</a><a href="/ar/contact/">اتصل بنا</a></div>
+<div><h4>قانوني</h4><a href="/ar/privacy-policy/">سياسة الخصوصية</a><a href="/ar/terms/">شروط الاستخدام</a><a href="/ar/refund-policy/">سياسة الاسترداد</a><a href="/ar/license/">الترخيص</a><a href="/ar/dmca/">حقوق النشر / DMCA</a></div>
+</div><div class="legal"><div class="wrap">© 2026 CAD Lisp. AutoCAD علامة تجارية مسجلة لشركة Autodesk, Inc. و/أو شركاتها التابعة في الولايات المتحدة و/أو دول أخرى. موقع CAD Lisp غير تابع لشركة Autodesk, Inc. وغير معتمد أو مؤيد أو مدعوم منها. المخططات موارد تصميم وليست مستندات تنفيذ معتمدة للموقع؛ يجب دائماً مراجعة العمل من مهندس مرخص وفق أكواد منطقتك.</div></div></footer>
+<div class="toast" id="toast"></div>
+<script>var L={already:"موجود في سلتك أصلاً",added:"أُضيف إلى السلة: "};
+function cart(){try{return JSON.parse(localStorage.getItem('cad-lisp_cart')||'[]')}catch(e){return[]}}
+function saveCart(c){localStorage.setItem('cad-lisp_cart',JSON.stringify(c));paintCart()}
+function paintCart(){var n=cart().length;document.querySelectorAll('.cartcount').forEach(function(e){e.textContent=n})}
+function toast(m){var t=document.getElementById('toast');if(!t)return;t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2600)}
+function addToCart(slug,name,price){var c=cart();if(c.some(function(i){return i.slug===slug})){toast(L.already);return}c.push({slug:slug,name:name,price:price});saveCart(c);toast(L.added+name)}
+document.addEventListener('DOMContentLoaded',function(){paintCart();
+ var f=document.querySelectorAll('.filters button');
+ f.forEach(function(b){b.addEventListener('click',function(){f.forEach(function(x){x.classList.remove('on')});b.classList.add('on');filterCards()})});
+ var s=document.getElementById('search');if(s)s.addEventListener('input',filterCards);
+});
+function filterCards(){var on=document.querySelector('.filters button.on');var f=on?on.dataset.f:'all';
+ var q=(document.getElementById('search')||{}).value||'';q=q.toLowerCase();
+ document.querySelectorAll('[data-card]').forEach(function(c){
+  var ok=(f==='all'||c.dataset.card.split(' ').indexOf(f)>-1)&&c.textContent.toLowerCase().indexOf(q)>-1;
+  c.style.display=ok?'':'none';});
+ document.querySelectorAll('[data-group]').forEach(function(g){
+  var any=false;g.querySelectorAll('[data-card]').forEach(function(c){if(c.style.display!=='none')any=true});
+  g.style.display=any?'':'none';});}
+</script>
+</body></html>
