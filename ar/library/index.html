@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -121,77 +122,77 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="filters"><button class="on" data-f="all">الكل</button><button data-f="block-tools">أدوات البلوكات</button><button data-f="cleanup-and-files">التنظيف والملفات</button><button data-f="data-export">تصدير البيانات</button><button data-f="dimensions">الأبعاد</button><button data-f="drawing-and-editing">الرسم والتحرير</button><button data-f="electrical-design">التصميم الكهربائي</button><button data-f="layer-tools">أدوات الطبقات</button><button data-f="measuring-and-totals">القياس والمجاميع</button><button data-f="other">أدوات أخرى</button><button data-f="plotting">الطباعة</button><button data-f="polyline-tools">أدوات الخطوط المتعددة</button><button data-f="text-tools">أدوات النصوص</button></div>
 <div data-group="block-tools"><h2 class="sec" style="margin-top:34px">أدوات البلوكات (11)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/a2tx-attributes-to-plain-text/">Attributes to Plain Text (A2TX)</a></h3>
 <p>ينشئ نسخة نصية عادية TEXT من كل قيمة سمة في البلوكات المحددة، في موضع السمة وارتفاعها نفسهما، ويترك البلوكات دون تغيير.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">A2TX</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/a2tx-attributes-to-plain-text/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">GPL-2.0-only</span></div>
 <h3><a href="/ar/library/attpfromlst-insert-attributed-blocks-from-csv/">ATTPFROMLST Attribute Importer</a></h3>
 <p>يُدرج بلوكًا واحدًا مقابل كل سطر في ملف CSV/TXT يحدد سطره الأول أسماء الحقول، عند الإحداثيات X,Y(,Z)، ويملأ السمات التي تطابق وسومها أسماء الأعمدة.</p>
 <p class="meta">المؤلف: Thomas Gail Haws (original), Franklin Rodriguez (modifications)<br><span class="cmd">ATTPFROMLST</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/attpfromlst-insert-attributed-blocks-from-csv/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/bc-block-count-by-name/">Block Count by Name (BC)</a></h3>
 <p>يحسب عدد مراجع البلوكات ضمن مجموعة محددة أو في الرسم بأكمله، مجمّعةً بحسب اسم البلوك مع إدراج البلوكات الديناميكية تحت اسمها الحقيقي، ويعرض المجموع الكلي.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">BC</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/bc-block-count-by-name/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/blockscale-scale-at-insertion-point/">Scale Each Block at Its Own Base Point</a></h3>
 <p>يقيس الأمر BLOCKSCALE كل بلوك وTEXT وMTEXT محدد حول نقطة إدراجه الخاصة بمعامل واحد، بدلًا من القياس حول نقطة أساس مشتركة كما يفعل أمر SCALE.</p>
 <p class="meta">المؤلف: Lance A. Endres<br><span class="cmd">BLOCKSCALE</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/blockscale-scale-at-insertion-point/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/ar/library/bulkpaste-insert-folder-as-blocks/">BULKPASTE</a></h3>
 <p>يُدرج الأمر BULKPASTE كل ملفات DWG وDXF من مجلد مختار داخل الرسم الحالي على هيئة بلوكات في صف أو عمود، ويضع على كل منها تسمية باسم ملفه.</p>
 <p class="meta">المؤلف: KDWorks<br><span class="cmd">BULKPASTE</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/bulkpaste-insert-folder-as-blocks/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ibnp-insert-block-at-endpoints-intersections/">Insert Block at Line Ends/Intersections (IBNP)</a></h3>
 <p>يُدرج بلوكًا مختارًا عند نقاط نهايات الخطوط والأقواس والخطوط المتعددة المحددة و/أو نقاط تقاطعها المتبادلة، بوضع بلوك واحد تمامًا عند كل نقطة.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">IBNP</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ibnp-insert-block-at-endpoints-intersections/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ibot-insert-block-at-text-points/">Insert Block at Text Points (IBOT)</a></h3>
 <p>يُدرج بلوكاً مُعرَّفاً مسبقاً في الرسم عند نقطة إدراج كل عنصر TEXT أو MText مُختار، بمقياس ثابت قدره 1 ودوران قدره 0.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">IBOT</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ibot-insert-block-at-text-points/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ibvx-block-at-polyline-vertices/">Insert Block at Vertex Point (IBVX)</a></h3>
 <p>يُدرج الأمر IBVX بلوكاً مُسمّى عند كل رأس من رؤوس الخطوط المتعددة (Polylines) المُختارة، وهو مفيد لوضع الأعمدة أو الخوازيق أو رموز النقاط على امتداد مسار.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">IBVX</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ibvx-block-at-polyline-vertices/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/mepcount-block-counter-table-csv/">MEP Block Counter (MEPCOUNT)</a></h3>
 <p>يعدّ البلوكات حسب الاسم أو حسب الاسم والطبقة، ويتخطى المراجع الخارجية (Xrefs) والبلوكات مجهولة الاسم، ويمكنه وضع النتيجة كجدول AutoCAD أو حفظها بصيغة CSV.</p>
 <p class="meta">المؤلف: Mohamed Suhail (BuildMEP)<br><span class="cmd">MEPCOUNT</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/mepcount-block-counter-table-csv/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/rmba-rotate-blocks-two-point-angle/">Rotate Blocks to Two-Point Angle</a></h3>
 <p>يضبط الأمر RMBA دوران جميع مراجع البلوكات المحددة على الزاوية المعرّفة بنقطتين يتم اختيارهما، بحيث يدور كل بلوك حول نقطة إدراجه الخاصة.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">RMBA</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/rmba-rotate-blocks-two-point-angle/">تنزيل</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="أدوات البلوكات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات البلوكات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/unmirror-mirrored-blocks-and-lines/">Unmirror (UNMIRROR)</a></h3>
 <p>يعيد الأمر UNMIRROR البلوكات المعكوسة (ذات المقياس السالب) إلى مقياس موجب، ويعيد تموضع خصائصها، ويجعل الخطوط تتجه من اليسار إلى اليمين.</p>
@@ -199,42 +200,42 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/unmirror-mirrored-blocks-and-lines/">تنزيل</a></div>
 </div></div></div><div data-group="cleanup-and-files"><h2 class="sec" style="margin-top:34px">التنظيف والملفات (6)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">Apache-2.0</span></div>
 <h3><a href="/ar/library/asnap-round-line-coordinates-to-grid/">AutoSnap (ASNAP)</a></h3>
 <p>يقرّب رؤوس الخطوط والخطوط المتعددة إلى أقرب مضاعف لخطوة محددة، ويرسم نسخًا منظّفة على طبقة منفصلة باسم Asnap مع الاحتفاظ بالعناصر الأصلية.</p>
 <p class="meta">المؤلف: Li Jingkang (李靖康)<br><span class="cmd">ASNAP</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/asnap-round-line-coordinates-to-grid/">تنزيل</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/cin-erase-objects-inside-polyline/">Erase Objects Inside Polygon (CIN)</a></h3>
 <p>يمسح كل عنصر تقع نقطته المرجعية (نقطة البداية أو الإدراج أو المركز) داخل حدود خط متعدد مختار، دون طلب تأكيد.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">CIN</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/cin-erase-objects-inside-polyline/">تنزيل</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/explodetotal-explode-all-blocks-bind-xrefs/">Explode All Blocks and Bind Xrefs (EXPLODETOTAL)</a></h3>
 <p>يربط كل المراجع الخارجية (xrefs)، ويفك قفل كل الطبقات، ويفجّر كل البلوكات في الرسم بما فيها المتداخلة، ثم ينفّذ التنقية (purge)، مع وضع آمن يُبقي على بعض البلوكات.</p>
 <p class="meta">المؤلف: Fauzan Alfi<br><span class="cmd">EXPLODETOTAL</span> <span class="cmd">EXPLODETOTALSAFE</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/explodetotal-explode-all-blocks-bind-xrefs/">تنزيل</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/flat-chz-getz-z-elevation-tools/">Flatten / Set Z / Get Z (FLAT, CHZ, GETZ)</a></h3>
 <p>ثلاثة أوامر صغيرة للمناسيب: يضع FLAT العناصر المحددة عند Z=0، وينقلها CHZ إلى منسوب يُكتب يدويًا، ويعرض GETZ قيمة Z أو منسوب عنصر واحد.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">CHZ</span> <span class="cmd">FLAT</span> <span class="cmd">GETZ</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/flat-chz-getz-z-elevation-tools/">تنزيل</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/lwp-erase-all-on-picked-layer/">Delete Layer Contents (LWP)</a></h3>
 <p>يمسح الأمر LWP كل عنصر على طبقة عنصر واحد مُختار، في فضاء النموذج وجميع التخطيطات (Layouts)، دون طلب تأكيد؛ وتبقى الطبقة نفسها.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">LWP</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/lwp-erase-all-on-picked-layer/">تنزيل</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="التنظيف والملفات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التنظيف والملفات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/pa-audit-and-purge-all/">Audit and Purge All (PA)</a></h3>
 <p>يشغّل أمر AUDIT مع الإصلاح التلقائي، ثم ينظّف (Purge) جميع العناصر المُسمّاة غير المستخدمة ثلاث مرات ويزيل التطبيقات المسجّلة غير المستخدمة، دون أي مطالبات.</p>
@@ -242,70 +243,70 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pa-audit-and-purge-all/">تنزيل</a></div>
 </div></div></div><div data-group="data-export"><h2 class="sec" style="margin-top:34px">تصدير البيانات (10)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">Unlicense</span></div>
 <h3><a href="/ar/library/atout-atin-attribute-export-import/">Attribute Export-Import (ATOUT, ATIN)</a></h3>
 <p>يصدّر سمات البلوكات إلى ملف CSV أو ملف مفصول بعلامات جدولة، مع إمكانية فتحه في Excel، ثم يستورد القيم المعدّلة ويعيدها إلى البلوكات نفسها اعتمادًا على المعرّف (handle).</p>
 <p class="meta">المؤلف: GitHubUser5376<br><span class="cmd">ATHELP</span> <span class="cmd">ATIN</span> <span class="cmd">ATIN-All</span> <span class="cmd">+12</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/atout-atin-attribute-export-import/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/ar/library/ctexport-civil-point-tools/">AutoLISP Civil Tools Community (CTCOORD, CTEXPORT, CTIMPORT, CTELEV, CTCHAINAGE, CTINTERP, CTPROFILE)</a></h3>
 <p>مجموعة مساحية من سبعة أوامر لعناصر POINT: تسميات للإحداثيات والمناسيب، وتصدير واستيراد بصيغة CSV، وحساب المسافة التراكمية والإزاحة، واستيفاء المناسيب.</p>
 <p class="meta">المؤلف: Truong Hoa and contributors<br><span class="cmd">CTCHAINAGE</span> <span class="cmd">CTCOORD</span> <span class="cmd">CTELEV</span> <span class="cmd">+4</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ctexport-civil-point-tools/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/dwg2dxf-batch-convert-folder/">DWG2DXF</a></h3>
 <p>يحوّل الأمر DWG2DXF كل ملفات DWG في مجلد ومجلداته الفرعية إلى صيغة DXF نصية (ASCII)، مع ربط المراجع الخارجية أولًا، ودون حفظ ملفات DWG المصدر أبدًا.</p>
 <p class="meta">المؤلف: FreudsCAT<br><span class="cmd">DWG2DXF</span> <span class="cmd">DXFCFG</span> <span class="cmd">DXFPATH</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/dwg2dxf-batch-convert-folder/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/exportplotdata-parcels-to-csv/">Export Plot Data (EXPORTPLOTDATA)</a></h3>
 <p>يطابق الأمر EXPORTPLOTDATA خطوط قطع الأراضي المتعددة مع نص الرقم داخل كل قطعة، ويكتب رقم القطعة ومساحتها وإحداثيَّي مركزها X/Y في ملف CSV.</p>
 <p class="meta">المؤلف: Vijay (vjspab)<br><span class="cmd">ExportPlotData</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/exportplotdata-parcels-to-csv/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/pcsv-polyline-vertices-to-csv/">Export Polyline Coordinates (PCSV)</a></h3>
 <p>يكتب الأمر PCSV كل رأس من رؤوس خط متعدد مُختار إلى ملف CSV بأعمدة لرقم النقطة والإحداثي الشرقي والإحداثي الشمالي والمنسوب، جاهزاً لبرنامج Excel.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PCSV</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pcsv-polyline-vertices-to-csv/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ptim-import-xyz-points-as-text/">Import Points (X,Y,Z,Remark) as Text</a></h3>
 <p>يقرأ الأمر PTIM ملف CSV/TXT يحتوي على صفوف X,Y,Z,Remark ويضع الملاحظة كنص عند كل موضع ثلاثي الأبعاد، مما يتيح إدخال النقاط المساحية إلى الرسم بسرعة.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PTIM</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ptim-import-xyz-points-as-text/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/pxyz-export-text-points-to-csv/">Export Text Points to CSV (PXYZ)</a></h3>
 <p>يُصدّر إحداثيات الإدراج X وY وZ ومحتوى كائنات TEXT المحددة إلى ملف CSV، وذلك مثلاً لحصر المناسيب النقطية المكتوبة كنص.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PXYZ</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pxyz-export-text-points-to-csv/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/texttocsv-text-table-to-csv/">Text Table to CSV</a></h3>
 <p>يحوّل الأمر TEXTTOCSV جدولاً مرسوماً بكائنات TEXT وMTEXT منفصلة إلى ملف CSV، مجمّعاً الصفوف حسب Y والأعمدة حسب X؛ ويحتوي الملف أيضاً على أوامر ترقيم.</p>
 <p class="meta">المؤلف: ddddo<br><span class="cmd">BLKNUM</span> <span class="cmd">INSERTINDEX</span> <span class="cmd">NUMCOPY</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/texttocsv-text-table-to-csv/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/vtab-polyline-vertex-coordinate-table/">Polyline Coordinate Table (VTAB)</a></h3>
 <p>يبني جدول إحداثيات نصياً (الرقم، والإحداثي الشرقي، والإحداثي الشمالي، وبالنسبة للخطوط المتعددة ثلاثية الأبعاد: المنسوب) من رؤوس خط متعدد محدد.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">VTAB</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/vtab-polyline-vertex-coordinate-table/">تنزيل</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="تصدير البيانات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">تصدير البيانات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/xtbl-csv-to-autocad-table/">CSV to AutoCAD Table</a></h3>
 <p>يُدرج الأمر XTBL ملف CSV محفوظاً من Excel ككائن TABLE أصيل في AutoCAD عند نقطة يتم اختيارها، سائلاً عن عرض العمود وارتفاع الصف.</p>
@@ -313,21 +314,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/xtbl-csv-to-autocad-table/">تنزيل</a></div>
 </div></div></div><div data-group="dimensions"><h2 class="sec" style="margin-top:34px">الأبعاد (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="الأبعاد" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الأبعاد</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/msa7-mleader-smart-align/">MLeaderSmartAlign (MSA7)</a></h3>
 <p>يحاذي القوائد المتعددة (Multileaders) المُختارة على امتداد خط تسحبه مع معاينة مباشرة، مرتّباً إياها لتقليل تقاطع خطوط القوائد، مع تخطيط محيطي اختياري.</p>
 <p class="meta">المؤلف: Pavel Ivashin<br><span class="cmd">MLEADERSMARTALIGN</span> <span class="cmd">MSA7</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/msa7-mleader-smart-align/">تنزيل</a></div>
 </div><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="الأبعاد" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الأبعاد</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/plotdim-plot-dimensions-and-area/">Plot Dimensions and Area Label</a></h3>
 <p>يضع الأمر PLOTDIM أبعاداً محاذية على الجوانب الأربعة لقطعة أرض مستطيلة، ويكتب تسمية مقروءة بصيغة &#x27;Area: ... sq.m&#x27; في المنتصف على امتداد الجانب الطويل.</p>
 <p class="meta">المؤلف: Vijay (vjspab)<br><span class="cmd">PLOTDIM</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/plotdim-plot-dimensions-and-area/">تنزيل</a></div>
 </div><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="الأبعاد" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الأبعاد</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/textoverride-dimension-text-override/">Dimension Text Override (TEXTOVERRIDE)</a></h3>
 <p>يضبط أو يمسح تجاوز نص الأبعاد لعدد كبير من الأبعاد دفعة واحدة، مع رموز مختصرة لملاحظات شائعة مثل TYP وO.C. وTHRU، أو ينسخ تجاوزاً واحداً إلى غيره.</p>
@@ -335,28 +336,28 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/textoverride-dimension-text-override/">تنزيل</a></div>
 </div></div></div><div data-group="drawing-and-editing"><h2 class="sec" style="margin-top:34px">الرسم والتحرير (4)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="الرسم والتحرير" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الرسم والتحرير</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/cgrd-easting-northing-coordinate-grid/">Coordinate Grid with E/N Labels (CGRD)</a></h3>
 <p>يرسم شبكة إحداثيات فوق منطقة مختارة بتباعد محدد، ويضع على خطوطها تسميات بقيم «E» (الإحداثي الشرقي) في الأسفل و«N» (الإحداثي الشمالي) على اليسار.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">CGRD</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/cgrd-easting-northing-coordinate-grid/">تنزيل</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="الرسم والتحرير" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الرسم والتحرير</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/chm-chainage-marks-along-alignment/">Mark Chainages Along Alignment</a></h3>
 <p>يسير الأمر CHM على طول محور محدد بمسافة ثابتة، ويرسم علامة عمودية عند كل محطة وتسمية للمسافة التراكمية (chainage) ببادئة ولاحقة محددتين.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">CHM</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/chm-chainage-marks-along-alignment/">تنزيل</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="الرسم والتحرير" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الرسم والتحرير</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/ar/library/pointsin-survey-points-importer/">Survey Points Importer (POINTSIN)</a></h3>
 <p>يقرأ ملف نقاط بصيغة PNEZD/PENZD ويضع عند كل نقطة مساحية بلوكاً بنقطة ذات خصائص (الرقم والوصف والمنسوب) وبلوك رمز ونقطة ثلاثية الأبعاد.</p>
 <p class="meta">المؤلف: Thomas Gail Haws<br><span class="cmd">INSPT</span> <span class="cmd">POINTSIN</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pointsin-survey-points-importer/">تنزيل</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="الرسم والتحرير" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الرسم والتحرير</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/trimp-break-gap-at-crossing-line/">Break Gap at Cutting Line (TRIMP)</a></h3>
 <p>يكسر الخطوط المحددة عند تقاطعها مع خط قطع يتم اختياره، تاركاً فجوة متساوية على الجانبين، حتى تظهر الخطوط المتقاطعة منقطعة.</p>
@@ -364,7 +365,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/trimp-break-gap-at-crossing-line/">تنزيل</a></div>
 </div></div></div><div data-group="electrical-design"><h2 class="sec" style="margin-top:34px">التصميم الكهربائي (1)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="electrical-design">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 19h16M12 5v14M8 5v4m8-4v4M8 19v-4m8 4v-4"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-electrical-design.svg" alt="التصميم الكهربائي" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">التصميم الكهربائي</span><span class="badge free">Apache-2.0</span></div>
 <h3><a href="/ar/library/tagdevices-fire-alarm-device-tags/">Fire Alarm Device Tagger (TAGDEVICES)</a></h3>
 <p>يكتب علامات مثل L1/SD-1-GF أسفل بلوكات أجهزة إنذار الحريق، آخذاً نوع الجهاز من اسم البلوك ومضيفاً الحلقة والرقم التسلسلي والطابق.</p>
@@ -372,35 +373,35 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/tagdevices-fire-alarm-device-tags/">تنزيل</a></div>
 </div></div></div><div data-group="layer-tools"><h2 class="sec" style="margin-top:34px">أدوات الطبقات (5)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="أدوات الطبقات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الطبقات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/flatlay-move-to-one-layer-keep-appearance/">FlattenLayer (FLATLAY)</a></h3>
 <p>ينقل العناصر المحددة إلى طبقة واحدة ويحافظ على مظهرها بأن يكتب أولًا على كل عنصر لونه ونوع خطه وسماكة خطه وشفافيته المأخوذة من الطبقة (ByLayer).</p>
 <p class="meta">المؤلف: zenius (zxzenius)<br><span class="cmd">flatlay</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/flatlay-move-to-one-layer-keep-appearance/">تنزيل</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="أدوات الطبقات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الطبقات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/layaiacreateall-aia-ncs-layers/">AG Layers AIA v5 (AIA/NCS standard layers)</a></h3>
 <p>ينشئ أو يحذف نحو 1450 طبقة قياسية أمريكية وفق معيار AIA/NCS v5 مع الألوان وأنواع الخطوط والأوصاف، لجميع التخصصات أو لرموز تخصصات مُختارة.</p>
 <p class="meta">المؤلف: Arthur Ganem (LetsBIMtogether)<br><span class="cmd">LayAIAcreateAll</span> <span class="cmd">LayAIAcreateOnly</span> <span class="cmd">LayAIAdeleteAll</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/layaiacreateall-aia-ncs-layers/">تنزيل</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="أدوات الطبقات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الطبقات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/laycl-layer-color-legend/">Layer Color Legend Generator</a></h3>
 <p>يرسم الأمر LAYCL مفتاحاً (Legend) مرتّباً أبجدياً لجميع طبقات الرسم: خط على كل طبقة، يليه اسم الطبقة ورقم لونها ووصفها.</p>
 <p class="meta">المؤلف: Arthur Ganem (LetsBIMtogether)<br><span class="cmd">LayCL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/laycl-layer-color-legend/">تنزيل</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="أدوات الطبقات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الطبقات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ldel-delete-all-on-layer/">Delete Everything on a Layer</a></h3>
 <p>يمسح الأمر LDEL كل عنصر على طبقة عنصر مُختار بعد تأكيد بـ Y/N؛ ويرفض الطبقات المُقفلة ويُبقي على الطبقة نفسها.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">LDEL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ldel-delete-all-on-layer/">تنزيل</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="أدوات الطبقات" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الطبقات</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/lo-lf-ll-layer-control-with-history/">Layer Control (LO, OL, LF, FL, LL, LU)</a></h3>
 <p>تقوم الأوامر LO وLF وLL بإطفاء طبقات العناصر المُختارة أو تجميدها أو قفلها؛ بينما تعكس الأوامر OL وFL وLU هذه التغييرات خطوة بخطوة، بدءاً بأحدث مجموعة.</p>
@@ -408,112 +409,112 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/lo-lf-ll-layer-control-with-history/">تنزيل</a></div>
 </div></div></div><div data-group="measuring-and-totals"><h2 class="sec" style="margin-top:34px">القياس والمجاميع (16)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/aru-area-in-six-units/">Display Area in Units (ARU)</a></h3>
 <p>يعرض الأمر ARU مساحة خط متعدد مغلق بالمتر المربع والبوصة المربعة والقدم المربعة والياردة المربعة والأكر والهكتار، ويضع لها تسمية بوحدة m².</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">ARU</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/aru-area-in-six-units/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/bdtbl-bd-bearing-distance-table/">Bearings and Distances Table (BDTBL, BD)</a></h3>
 <p>يعرض الأمر BDTBL كل قطعة من الخط المتعدد مع اتجاهها المساحي (مثل N 12°34&#x27;56&quot; E) وطولها في جدول AutoCAD حقيقي، بينما يضع الأمر BD تسمية على خط واحد.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">BD</span> <span class="cmd">BDTBL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/bdtbl-bd-bearing-distance-table/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/elvd-interpolate-levels-between-texts/">Interpolate Levels Between Two Texts (ELVD)</a></h3>
 <p>يضع نصوص مناسيب مستوفاة خطيًا بتباعد ثابت على طول الخط المستقيم الواصل بين نصَّي منسوب موجودين يُختاران في الرسم.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">ELVD</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/elvd-interpolate-levels-between-texts/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/ar/library/geotables-curve-line-point-tables/">Curve, Line and Point Tables (GEOTABLES)</a></h3>
 <p>يسمّي الأقواس أو الخطوط أو نقاط نهاياتها بأسماء مثل C1 وL1 وP1، وينشئ جداول للمنحنيات والخطوط والنقاط تتضمن نصف القطر والطول والاتجاه والإحداثيات.</p>
 <p class="meta">المؤلف: Thomas Gail Haws<br><span class="cmd">CRVS-GT</span> <span class="cmd">CRVS-GTARCSLINES</span> <span class="cmd">CRVS-GTPOINTS</span> <span class="cmd">+6</span></p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/geotables-curve-line-point-tables/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/kl-count-and-total-length/">KL - Count &amp; Total Length</a></h3>
 <p>يعرض الأمر KL طول كل خط وخط متعدد ومنحنى Spline مُختار على سطر الأوامر، ويُظهر عدد العناصر والطول الإجمالي في مربع تنبيه.</p>
 <p class="meta">المؤلف: Zaid Serieh (ZUS KILLER)<br><span class="cmd">KL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/kl-count-and-total-length/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/labelacres-area-label-in-acres/">Label Area in Acres (LABELACRES)</a></h3>
 <p>يحسب مساحة الخطوط المتعددة المغلقة والتهشيرات والدوائر والقطوع الناقصة والمناطق (Regions) المُختارة بوحدة الأكر، ويضع تسمية مثل &quot;2.3 AC&quot; في منتصف كل منها.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">LABELACRES</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/labelacres-area-label-in-acres/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/maar-label-and-total-polygon-areas/">Label and Total Polygon Areas (MAAR)</a></h3>
 <p>يكتب مساحة كل خط متعدد مُختار كتسمية نصية داخله، ويطبع المساحة الإجمالية لجميع الخطوط المتعددة المُختارة على سطر الأوامر.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">MAAR</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/maar-label-and-total-polygon-areas/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/mcarea-cadastral-area-label-at-centroid/">Cadastral Area Label (MCAREA)</a></h3>
 <p>يحسب مساحة خط متعدد مغلق ويكتبها كنص MTEXT عند مركز ثقل المضلّع الحقيقي، مع خيار لتقريب الإحداثيات إلى منزلتين عشريتين أولاً.</p>
 <p class="meta">المؤلف: Ronny García Guzmán<br><span class="cmd">MCAREA</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/mcarea-cadastral-area-label-at-centroid/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/mctable-coordinate-bearing-table/">Coordinate and Bearing Table</a></h3>
 <p>يبني الأمر MCTABLE جدول إحداثيات للرؤوس وجدولاً للاتجاهات (Bearings) والمسافات من خط متعدد مغلق، ويعلّم كل رأس بدائرة وتسمية رقمية.</p>
 <p class="meta">المؤلف: Ronny García Guzmán<br><span class="cmd">MCTABLE</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/mctable-coordinate-bearing-table/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ne-zl-coordinate-elevation-labels/">Northing/Easting and Elevation Labels (NE, ZL)</a></h3>
 <p>أمران للتسمية: يكتب NE الإحداثيين الشمالي والشرقي عند نقاط مُختارة كنص MText بسطرين، ويكتب ZL منسوب النقاط ثلاثية الأبعاد المُختارة كنص.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">NE</span> <span class="cmd">ZL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ne-zl-coordinate-elevation-labels/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/pips-pipe-slope-from-invert-levels/">Pipe Slope from Invert Levels</a></h3>
 <p>يأخذ الأمر PIPS نقطتين ومنسوبي قاعيهما الداخليين (Invert Levels)، ويعرض طول الأنبوب والهبوط والميل بصيغ 1:X والنسبة المئوية والدرجات، ويحذّر من الميل العكسي ويضيف تسمية.</p>
 <p class="meta">المؤلف: CivilTechSource (AutoCAD Lisps 4 All)<br><span class="cmd">Pips</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pips-pipe-slope-from-invert-levels/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/plen-length-totals-by-layer/">Length Totals by Layer (PLEN)</a></h3>
 <p>يجمع أطوال الخطوط والخطوط المتعددة المُختارة طبقةً طبقة، ويكتب مجاميع كل طبقة والمجموع الكلي كنص في الرسم.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PLEN</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/plen-length-totals-by-layer/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/slp-slope-label-between-points/">Slope Between Two Points</a></h3>
 <p>يحسب الأمر SLP الميل بين نقطتين ثلاثيتي الأبعاد يتم اختيارهما من فرق المنسوب بينهما مقسوماً على المسافة الأفقية، ويضع التسمية عند نقطة المنتصف.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">SLP</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/slp-slope-label-between-points/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/tarea-area-label-square-metres/">Area Label in Square Metres (TAREA)</a></h3>
 <p>يضع تسمية لمساحة الخطوط المتعددة المغلقة المختارة بالمتر المربع، بعد تحويلها من وحدات الرسم، مع معاينة حية للتسمية قبل وضعها.</p>
 <p class="meta">المؤلف: ddddo<br><span class="cmd">TAREA</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/tarea-area-label-square-metres/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/tlen-total-length-of-curves/">Total Length (TLEN)</a></h3>
 <p>يجمع الطول الحقيقي للخطوط والخطوط المتعددة والأقواس والدوائر والقطوع الناقصة والمنحنيات الحرة المحددة، ويطبع المجموع بوحدات الرسم وبالميل.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">TLEN</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/tlen-total-length-of-curves/">تنزيل</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="القياس والمجاميع" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">القياس والمجاميع</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/totalarea-sum-closed-areas/">Total Area</a></h3>
 <p>يجمع الأمر TOTALAREA مساحات الخطوط المتعددة المغلقة والتهشيرات والدوائر والقطوع الناقصة والمناطق المحددة، ويعرض العدد والمجموع في سطر الأوامر.</p>
@@ -521,21 +522,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/totalarea-sum-closed-areas/">تنزيل</a></div>
 </div></div></div><div data-group="other"><h2 class="sec" style="margin-top:34px">أدوات أخرى (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="أدوات أخرى" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات أخرى</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/bak-timestamped-drawing-backup/">Timestamped Backup Copy</a></h3>
 <p>يكتب الأمر BAK نسخة من ملف DWG المحفوظ مختومة بالتاريخ والوقت داخل مجلد فرعي باسم bak بجوار ملف الرسم، ليمنحك نسخًا احتياطية سريعة للإصدارات يدويًا.</p>
 <p class="meta">المؤلف: Jacob Dein<br><span class="cmd">BAK</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/bak-timestamped-drawing-backup/">تنزيل</a></div>
 </div><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="أدوات أخرى" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات أخرى</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/t2z-point-z-from-nearest-text/">Point Z from Nearest Text (T2Z)</a></h3>
 <p>يضبط قيمة Z للنقاط أو البلوكات المحددة على الرقم الموجود في أقرب نص، ويضيف تسمية تحقق صغيرة تُظهر كل منسوب جديد.</p>
 <p class="meta">المؤلف: CivilTechSource (AutoCAD Lisps 4 All)<br><span class="cmd">T2Z</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/t2z-point-z-from-nearest-text/">تنزيل</a></div>
 </div><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="أدوات أخرى" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات أخرى</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/ar/library/turn-vehicle-turning-path-tracker/">Turning Path Tracker (TURN)</a></h3>
 <p>الأمر TURN أداة مجانية لمسار الكنس: يتبع مساراً على خط متعدد بمركبة ويرسم مسارات الإطارات وحدود جسم المركبة على فترات والغلاف المكنوس.</p>
@@ -543,21 +544,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/turn-vehicle-turning-path-tracker/">تنزيل</a></div>
 </div></div></div><div data-group="plotting"><h2 class="sec" style="margin-top:34px">الطباعة (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="الطباعة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الطباعة</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/ar/library/batchplot-rectangles-to-pdfs/">BATCHPLOT</a></h3>
 <p>يطبع الأمر BATCHPLOT كل مستطيل موجود على طبقة batchplot في فضاء النموذج إلى ملف PDF مستقل بمقاس A3، ويحفظ الملفات مرقّمة في مجلد جديد.</p>
 <p class="meta">المؤلف: Piotr Iwanicki<br><span class="cmd">batchplot</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/batchplot-rectangles-to-pdfs/">تنزيل</a></div>
 </div><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="الطباعة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الطباعة</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/plt-publish-all-layouts-to-pdf/">Plot All Layouts to PDF (PLT)</a></h3>
 <p>ينشر الأمر PLT جميع تخطيطات فضاء الورقة في الرسم، مرتّبة حسب الاسم، إلى ملف PDF واحد متعدد الصفحات يُحفظ بجانب ملف DWG وبالاسم نفسه.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">PLT</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/plt-publish-all-layouts-to-pdf/">تنزيل</a></div>
 </div><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="الطباعة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">الطباعة</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/updatelayouts-rename-layouts-from-title-block/">Rename Layouts from Title Block Attributes</a></h3>
 <p>يعيد الأمر UPDATELAYOUTS تسمية كل علامة تبويب تخطيط برقم اللوحة وعنوانها المقروءين من خصائص بلوك العنوان الموضوع على ذلك التخطيط، لتخطيط واحد أو لجميع التخطيطات.</p>
@@ -565,28 +566,28 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/updatelayouts-rename-layouts-from-title-block/">تنزيل</a></div>
 </div></div></div><div data-group="polyline-tools"><h2 class="sec" style="margin-top:34px">أدوات الخطوط المتعددة (4)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="أدوات الخطوط المتعددة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الخطوط المتعددة</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/dbof-double-sided-polyline-offset/">Double-Sided Polyline Offset</a></h3>
 <p>يزيح الأمر DBOF الخطوط المتعددة المحددة إلى الجانبين في مرة واحدة، بمسافتين منفصلتين لليمين واليسار، بحيث تُستخرج حواف الطرق مباشرة من محاورها الوسطى.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">DBOF</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/dbof-double-sided-polyline-offset/">تنزيل</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="أدوات الخطوط المتعددة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الخطوط المتعددة</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/gapc-find-open-polylines/">Find Open Polylines</a></h3>
 <p>يعثر الأمر GAPC على الخطوط المتعددة المحددة غير المعلّمة كمغلقة، ويضع علامة دائرية عند نقطة بداية كل منها، في فحص سريع قبل حساب المساحات أو التظليل.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">GAPC</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/gapc-find-open-polylines/">تنزيل</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="أدوات الخطوط المتعددة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الخطوط المتعددة</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/ar/library/lineshell-offset-close-hatch/">LineShell</a></h3>
 <p>يقوم الأمر LINESHELL بإزاحة (Offset) الخطوط المركزية إلى الجانبين، وإغلاق النهايات، ودمجها في خط متعدد مغلق، ويمكنه تهشيره وتحويل النتيجة إلى بلوك.</p>
 <p class="meta">المؤلف: Franklin Rodriguez<br><span class="cmd">LineShell</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/lineshell-offset-close-hatch/">تنزيل</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="أدوات الخطوط المتعددة" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات الخطوط المتعددة</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/mcsubdiv-parcel-subdivision-by-area/">Parcel Subdivision by Area (MCSUBDIV)</a></h3>
 <p>يقسّم قطعة أرض مغلقة مستقيمة الأضلاع إلى قطع متساوية المساحة، أو إلى قطعة بمساحة أو نسبة مئوية معيّنة مع الباقي، باستخدام تقطيعات متوازية أو مروحية.</p>
@@ -594,112 +595,112 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/mcsubdiv-parcel-subdivision-by-area/">تنزيل</a></div>
 </div></div></div><div data-group="text-tools"><h2 class="sec" style="margin-top:34px">أدوات النصوص (16)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/ctextall-copy-text-to-many/">Copy Text to Many</a></h3>
 <p>يطبّق الأمر CTEXTALL نصًا واحدًا، مكتوبًا أو منسوخًا من عنصر مصدر، على عناصر كثيرة من نوع TEXT وMTEXT وسمات وأبعاد وخطوط إرشادية متعددة تُختار واحدًا تلو الآخر.</p>
 <p class="meta">المؤلف: Fauzan Alfi<br><span class="cmd">CTEXTALL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ctextall-copy-text-to-many/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/cth-scaletxt-text-height/">Change / Scale Text Height (CTH, SCALETXT)</a></h3>
 <p>يمنح الأمر CTH كل النصوص المحددة ارتفاعًا ثابتًا واحدًا، بينما يضرب الأمر SCALETXT ارتفاع كل نص الحالي في معامل محدد، دون أن تتحرك النصوص من مواضعها.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">CTH</span> <span class="cmd">SCALETXT</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/cth-scaletxt-text-height/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/m2tx-mtext-to-single-line-text/">MText to Single-Line Text (M2TX)</a></h3>
 <p>يحوّل كل عنصر MText مُختار إلى عنصر TEXT واحد بسطر واحد، بدمج فقراته في سطر واحد، ويحذف عناصر MText الأصلية.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">M2TX</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/m2tx-mtext-to-single-line-text/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/nscl-math-on-numeric-text/">Batch Numeric Text Calculator (NSCL)</a></h3>
 <p>يقوم الأمر NSCL بضرب قيم النصوص الرقمية المُختارة أو قسمتها أو الإضافة إليها أو الطرح منها، ويكتب النتيجة مكانها بأربع منازل عشرية.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">NSCL</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/nscl-math-on-numeric-text/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/ar/library/ny-circled-sequential-numbers/">Sıralı Numara (NY)</a></h3>
 <p>يرسم الأمر NY دائرة بداخلها الرقم التسلسلي التالي متمركزاً عند كل نقطة تنقر عليها؛ ويمكن ضبط رقم البداية ومقدار الزيادة ونصف قطر الدائرة.</p>
 <p class="meta">المؤلف: Mesut Akcan<br><span class="cmd">NY</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/ny-circled-sequential-numbers/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/pdec-text-decimal-places/">Set Decimal Places of Numeric Text</a></h3>
 <p>يعيد الأمر PDEC كتابة قيم عناصر TEXT الرقمية المُختارة بعدد ثابت من المنازل العشرية من 1 إلى 4، لتوحيد تنسيق تسميات المناسيب والإحداثيات.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PDEC</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/pdec-text-decimal-places/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/plotnum-number-plots-along-guide-line/">Plot Numbering Along a Guide Line (PLOTNUM)</a></h3>
 <p>يرقّم مضلّعات قطع الأراضي أو الغرف المغلقة بتسميات ذات بادئة مثل L01 وL02، بالترتيب الذي يمرّ به خط متعدد إرشادي مفتوح مرسوم يدوياً عبرها.</p>
 <p class="meta">المؤلف: Vijay (vjspab)<br><span class="cmd">PlotNum</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/plotnum-number-plots-along-guide-line/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/psfx-text-prefix-suffix/">Append Prefix, Suffix (PSFX)</a></h3>
 <p>يضيف الأمر PSFX البادئة و/أو اللاحقة نفسها إلى كل نص أحادي السطر محدد في مرة واحدة، وهو مفيد لترقيم المناسيب أو إضافة الوحدات إلى القيم.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">PSFX</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/psfx-text-prefix-suffix/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/rndv-round-numeric-text-to-increment/">Round Numeric Text (RNDV)</a></h3>
 <p>يقرّب قيمة كائنات TEXT الرقمية المحددة إلى أقرب مضاعف لخطوة مثل 0.005، ثم يعيد كتابة النتيجة بثلاث خانات عشرية.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">RNDV</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/rndv-round-numeric-text-to-increment/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/sltc-select-text-by-pattern/">Select Text by Pattern (SLTC)</a></h3>
 <p>يجد كل كائن TEXT أحادي السطر يبدأ محتواه بسلسلة معينة أو ينتهي بها أو يحتوي عليها، ويترك النتائج المطابقة محددة للتحرير.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">SLTC</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/sltc-select-text-by-pattern/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/snck-missing-duplicate-number-check/">Find Missing/Duplicate Numbers (SNCK)</a></h3>
 <p>يفحص تسميات الأرقام المحددة، ويعرض الأرقام المفقودة بين أدنى قيمة وأعلى قيمة والأرقام المستخدمة مرتين، ويعلّم التسميات المكررة.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">SNCK</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/snck-missing-duplicate-number-check/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/t2m-text-to-mtext/">TEXT to MTEXT</a></h3>
 <p>يحوّل الأمر T2M كل كائن TEXT أحادي السطر محدد إلى كائن MTEXT مستقل بنفس السلسلة والارتفاع والنمط والدوران، ثم يحذف كائن TEXT الأصلي.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">T2M</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/t2m-text-to-mtext/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/tfrm-box-around-text/">Box around a Text (TFRM)</a></h3>
 <p>يرسم الأمر TFRM خطاً متعدداً مستطيلاً مغلقاً حول كل كائن TEXT أو MTEXT محدد، بحجم يناسب حدود ذلك النص مع هامش صغير.</p>
 <p class="meta">المؤلف: BGol Community<br><span class="cmd">TFRM</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/tfrm-box-around-text/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/titlecase-makeupper-makelower-text-case/">Text Case Tools (TITLECASE, MAKEUPPER, MAKELOWER)</a></h3>
 <p>ثلاثة أوامر تغيّر النص المحدد إلى حالة العنوان Title Case أو الأحرف الكبيرة UPPERCASE أو الأحرف الصغيرة lowercase، مع الحفاظ على رموز تنسيق MText مثل الخطوط وفواصل الأسطر.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">MAKELOWER</span> <span class="cmd">MAKEUPPER</span> <span class="cmd">TITLECASE</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/titlecase-makeupper-makelower-text-case/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/trot-flip-upside-down-text/">Make Text Right-Side Up (TROT)</a></h3>
 <p>يجد كائنات TEXT وMTEXT وATTDEF المقلوبة (دورانها بين 90° و270°) داخل تحديد ما، ويديرها 180° لتُقرأ من اليسار إلى اليمين.</p>
 <p class="meta">المؤلف: Michael Flynn<br><span class="cmd">TROT</span> </p>
 <div class="row"><span class="price free">مجاني</span><a class="btn blue small" href="/ar/library/trot-flip-upside-down-text/">تنزيل</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="أدوات النصوص" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">أدوات النصوص</span><span class="badge free">MIT</span></div>
 <h3><a href="/ar/library/txsw-swap-two-texts/">Interchange Texts (TXSW)</a></h3>
 <p>يتبادل الأمر TXSW محتوى كائنين TEXT أو MTEXT يتم اختيارهما، بينما يبقى موضعهما وارتفاعهما وطبقتهما ودورانهما كما هي تماماً.</p>
