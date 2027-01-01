@@ -1555,7 +1555,7 @@ def build():
           '<text x="84" y="460" font-family="monospace" font-size="36" fill="#F9DC5C">Command: KDIM</text></svg>')
     write("/netlify.toml", """[build]
   publish = "."
-  command = "curl -fsSL -o /tmp/downloads.zip https://github.com/engkhaledalzagri/lispnest/releases/download/downloads-v1/cadlisps-downloads.zip && unzip -o /tmp/downloads.zip -d downloads && for f in assets/covers/*.webp.b64; do base64 -d \"$f\" > \"${f%.b64}\"; done"
+  command = "curl -fsSL -o /tmp/downloads.zip https://github.com/engkhaledalzagri/lispnest/releases/download/downloads-v1/cadlisps-downloads.zip && unzip -o /tmp/downloads.zip -d downloads && python3 -c 'import base64,glob; [open(f[:-4],\"wb\").write(base64.b64decode(open(f).read())) for f in glob.glob(\"assets/covers/*.webp.b64\")]'"
 
 [[headers]]
   for = "/ads.txt"
