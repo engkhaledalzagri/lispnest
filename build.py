@@ -5,7 +5,7 @@ Edit PRODUCTS / ARTICLES below, then re-run. Downloads live in downloads/.
 """
 import html, json, os, datetime
 
-BASE = "https://cad-lisp.netlify.app"
+BASE = "https://cadlisps.netlify.app"
 ADSENSE = "ca-pub-7511115833815306"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TODAY = datetime.date.today().isoformat()
@@ -766,7 +766,7 @@ def page(path, title, desc, body, lang="en", jsonld=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<meta name="google-site-verification" content="Pv5XbXs0NkrM-lBzc4AAqvVthU2LfZzAeCZ1w4FFmiw">
+<meta name="google-site-verification" content="WJLpZWIi-sPSE2Ej5B-LwyfevepXlX5r8UeE2wu60n0">
 <meta name="google-adsense-account" content="{ADSENSE}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}" crossorigin="anonymous"></script>
 <style>{CSS}</style>
