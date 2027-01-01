@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -121,77 +122,77 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="filters"><button class="on" data-f="all">All</button><button data-f="block-tools">Block Tools</button><button data-f="cleanup-and-files">Cleanup &amp; Files</button><button data-f="data-export">Data Export</button><button data-f="dimensions">Dimensions</button><button data-f="drawing-and-editing">Drawing &amp; Editing</button><button data-f="electrical-design">Electrical Design</button><button data-f="layer-tools">Layer Tools</button><button data-f="measuring-and-totals">Measuring &amp; Totals</button><button data-f="other">Other Tools</button><button data-f="plotting">Plotting</button><button data-f="polyline-tools">Polyline Tools</button><button data-f="text-tools">Text Tools</button></div>
 <div data-group="block-tools"><h2 class="sec" style="margin-top:34px">Block Tools (11)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/a2tx-attributes-to-plain-text/">Attributes to Plain Text (A2TX)</a></h3>
 <p>Creates a plain TEXT copy of every attribute value in the selected blocks, at the attribute&#x27;s position and height, and leaves the blocks unchanged.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">A2TX</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/a2tx-attributes-to-plain-text/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">GPL-2.0-only</span></div>
 <h3><a href="/library/attpfromlst-insert-attributed-blocks-from-csv/">ATTPFROMLST Attribute Importer</a></h3>
 <p>Inserts one block per line of a CSV/TXT file whose header names the fields, at X,Y(,Z), and fills in the attributes whose tags match the column names.</p>
 <p class="meta">By: Thomas Gail Haws (original), Franklin Rodriguez (modifications)<br><span class="cmd">ATTPFROMLST</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/attpfromlst-insert-attributed-blocks-from-csv/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/bc-block-count-by-name/">Block Count by Name (BC)</a></h3>
 <p>Counts block references in a selection or the whole drawing, grouped by block name with dynamic blocks under their real name, and lists a total.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">BC</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/bc-block-count-by-name/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/blockscale-scale-at-insertion-point/">Scale Each Block at Its Own Base Point</a></h3>
 <p>BLOCKSCALE scales each selected block, TEXT and MTEXT about its own insertion point by one factor, instead of about one common base point as SCALE does.</p>
 <p class="meta">By: Lance A. Endres<br><span class="cmd">BLOCKSCALE</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/blockscale-scale-at-insertion-point/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/library/bulkpaste-insert-folder-as-blocks/">BULKPASTE</a></h3>
 <p>BULKPASTE inserts every DWG and DXF file from a chosen folder into the current drawing as blocks in a row or column, labeling each with its file name.</p>
 <p class="meta">By: KDWorks<br><span class="cmd">BULKPASTE</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/bulkpaste-insert-folder-as-blocks/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ibnp-insert-block-at-endpoints-intersections/">Insert Block at Line Ends/Intersections (IBNP)</a></h3>
 <p>Inserts a chosen block at the endpoints and/or mutual intersections of selected lines, arcs and polylines, placing exactly one block at each point.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">IBNP</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ibnp-insert-block-at-endpoints-intersections/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ibot-insert-block-at-text-points/">Insert Block at Text Points (IBOT)</a></h3>
 <p>Inserts a block already defined in the drawing at the insertion point of every selected TEXT or MText, with a fixed scale of 1 and rotation of 0.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">IBOT</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ibot-insert-block-at-text-points/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ibvx-block-at-polyline-vertices/">Insert Block at Vertex Point (IBVX)</a></h3>
 <p>IBVX inserts a named block at every vertex of the selected polylines, useful for placing poles, piles or point symbols along a route.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">IBVX</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ibvx-block-at-polyline-vertices/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/mepcount-block-counter-table-csv/">MEP Block Counter (MEPCOUNT)</a></h3>
 <p>Counts blocks by name or by name and layer, skips xrefs and anonymous blocks, and can place the result as an AutoCAD table or save it as CSV.</p>
 <p class="meta">By: Mohamed Suhail (BuildMEP)<br><span class="cmd">MEPCOUNT</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/mepcount-block-counter-table-csv/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/rmba-rotate-blocks-two-point-angle/">Rotate Blocks to Two-Point Angle</a></h3>
 <p>RMBA sets the rotation of all selected block references to the angle defined by two picked points, each block turning about its own insertion point.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">RMBA</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/rmba-rotate-blocks-two-point-angle/">Download</a></div>
 </div><div class="card" data-card="block-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-block-tools.svg" alt="Block Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Block Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/unmirror-mirrored-blocks-and-lines/">Unmirror (UNMIRROR)</a></h3>
 <p>UNMIRROR turns mirrored blocks (negative scale) back to positive scale, repositions their attributes and makes lines run left to right.</p>
@@ -199,42 +200,42 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/unmirror-mirrored-blocks-and-lines/">Download</a></div>
 </div></div></div><div data-group="cleanup-and-files"><h2 class="sec" style="margin-top:34px">Cleanup &amp; Files (6)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">Apache-2.0</span></div>
 <h3><a href="/library/asnap-round-line-coordinates-to-grid/">AutoSnap (ASNAP)</a></h3>
 <p>Rounds line and polyline vertices to the nearest multiple of a given step and draws cleaned copies on a separate Asnap layer, keeping the originals.</p>
 <p class="meta">By: Li Jingkang (李靖康)<br><span class="cmd">ASNAP</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/asnap-round-line-coordinates-to-grid/">Download</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/cin-erase-objects-inside-polyline/">Erase Objects Inside Polygon (CIN)</a></h3>
 <p>Erases every object whose reference point (start, insertion or center point) lies inside a picked polyline boundary, without asking for confirmation.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">CIN</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/cin-erase-objects-inside-polyline/">Download</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/explodetotal-explode-all-blocks-bind-xrefs/">Explode All Blocks and Bind Xrefs (EXPLODETOTAL)</a></h3>
 <p>Binds all xrefs, unlocks every layer and explodes all blocks in the drawing, nested ones included, then purges; a safe mode keeps some blocks.</p>
 <p class="meta">By: Fauzan Alfi<br><span class="cmd">EXPLODETOTAL</span> <span class="cmd">EXPLODETOTALSAFE</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/explodetotal-explode-all-blocks-bind-xrefs/">Download</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/flat-chz-getz-z-elevation-tools/">Flatten / Set Z / Get Z (FLAT, CHZ, GETZ)</a></h3>
 <p>Three small elevation commands: FLAT sets selected objects to Z=0, CHZ moves them to a typed elevation, and GETZ reports the Z or elevation of one object.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">CHZ</span> <span class="cmd">FLAT</span> <span class="cmd">GETZ</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/flat-chz-getz-z-elevation-tools/">Download</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/lwp-erase-all-on-picked-layer/">Delete Layer Contents (LWP)</a></h3>
 <p>LWP erases every object on the layer of one picked object, in model space and all layouts, without asking for confirmation; the layer itself stays.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">LWP</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/lwp-erase-all-on-picked-layer/">Download</a></div>
 </div><div class="card" data-card="cleanup-and-files">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-cleanup-and-files.svg" alt="Cleanup &amp; Files" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Cleanup &amp; Files</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/pa-audit-and-purge-all/">Audit and Purge All (PA)</a></h3>
 <p>Runs AUDIT with automatic fixing, then purges all unused named objects three times and removes unused registered applications, with no prompts.</p>
@@ -242,70 +243,70 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pa-audit-and-purge-all/">Download</a></div>
 </div></div></div><div data-group="data-export"><h2 class="sec" style="margin-top:34px">Data Export (10)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">Unlicense</span></div>
 <h3><a href="/library/atout-atin-attribute-export-import/">Attribute Export-Import (ATOUT, ATIN)</a></h3>
 <p>Exports block attributes to a CSV or tab-delimited file, optionally opened in Excel, and imports the edited values back into the same blocks by handle.</p>
 <p class="meta">By: GitHubUser5376<br><span class="cmd">ATHELP</span> <span class="cmd">ATIN</span> <span class="cmd">ATIN-All</span> <span class="cmd">+12</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/atout-atin-attribute-export-import/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/library/ctexport-civil-point-tools/">AutoLISP Civil Tools Community (CTCOORD, CTEXPORT, CTIMPORT, CTELEV, CTCHAINAGE, CTINTERP, CTPROFILE)</a></h3>
 <p>A seven-command survey kit for POINT objects: coordinate and elevation labels, CSV export and import, chainage and offset, and elevation interpolation.</p>
 <p class="meta">By: Truong Hoa and contributors<br><span class="cmd">CTCHAINAGE</span> <span class="cmd">CTCOORD</span> <span class="cmd">CTELEV</span> <span class="cmd">+4</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ctexport-civil-point-tools/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/dwg2dxf-batch-convert-folder/">DWG2DXF</a></h3>
 <p>DWG2DXF converts every DWG in a folder and its subfolders to ASCII DXF, binding external references first; the source DWG files are never saved.</p>
 <p class="meta">By: FreudsCAT<br><span class="cmd">DWG2DXF</span> <span class="cmd">DXFCFG</span> <span class="cmd">DXFPATH</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/dwg2dxf-batch-convert-folder/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/exportplotdata-parcels-to-csv/">Export Plot Data (EXPORTPLOTDATA)</a></h3>
 <p>EXPORTPLOTDATA matches parcel polylines with the number text inside each one and writes plot number, area and center X/Y to a CSV file.</p>
 <p class="meta">By: Vijay (vjspab)<br><span class="cmd">ExportPlotData</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/exportplotdata-parcels-to-csv/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/pcsv-polyline-vertices-to-csv/">Export Polyline Coordinates (PCSV)</a></h3>
 <p>PCSV writes every vertex of a selected polyline to a CSV file with point number, Easting, Northing and elevation columns, ready for Excel.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PCSV</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pcsv-polyline-vertices-to-csv/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ptim-import-xyz-points-as-text/">Import Points (X,Y,Z,Remark) as Text</a></h3>
 <p>PTIM reads a CSV/TXT file of X,Y,Z,Remark rows and places the remark as text at each 3D position, bringing survey points into a drawing fast.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PTIM</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ptim-import-xyz-points-as-text/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/pxyz-export-text-points-to-csv/">Export Text Points to CSV (PXYZ)</a></h3>
 <p>Exports the X, Y, Z insertion coordinates and the content of selected TEXT objects to a CSV file, for example to list spot levels written as text.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PXYZ</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pxyz-export-text-points-to-csv/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/texttocsv-text-table-to-csv/">Text Table to CSV</a></h3>
 <p>TEXTTOCSV turns a table drawn with loose TEXT and MTEXT objects into a CSV file, grouping rows by Y and columns by X; the file also has numbering commands.</p>
 <p class="meta">By: ddddo<br><span class="cmd">BLKNUM</span> <span class="cmd">INSERTINDEX</span> <span class="cmd">NUMCOPY</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/texttocsv-text-table-to-csv/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/vtab-polyline-vertex-coordinate-table/">Polyline Coordinate Table (VTAB)</a></h3>
 <p>Builds a text-based coordinate table (No., Easting, Northing and, for 3D polylines, Elevation) from the vertices of a selected polyline.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">VTAB</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/vtab-polyline-vertex-coordinate-table/">Download</a></div>
 </div><div class="card" data-card="data-export">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-data-export.svg" alt="Data Export" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Data Export</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/xtbl-csv-to-autocad-table/">CSV to AutoCAD Table</a></h3>
 <p>XTBL inserts a CSV file saved from Excel as a native AutoCAD TABLE object at a picked point, asking for the column width and the row height.</p>
@@ -313,21 +314,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/xtbl-csv-to-autocad-table/">Download</a></div>
 </div></div></div><div data-group="dimensions"><h2 class="sec" style="margin-top:34px">Dimensions (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="Dimensions" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Dimensions</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/msa7-mleader-smart-align/">MLeaderSmartAlign (MSA7)</a></h3>
 <p>Aligns selected multileaders along a line you drag with a live preview, ordering them to reduce crossing leader lines, with an optional perimeter layout.</p>
 <p class="meta">By: Pavel Ivashin<br><span class="cmd">MLEADERSMARTALIGN</span> <span class="cmd">MSA7</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/msa7-mleader-smart-align/">Download</a></div>
 </div><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="Dimensions" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Dimensions</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/plotdim-plot-dimensions-and-area/">Plot Dimensions and Area Label</a></h3>
 <p>PLOTDIM puts aligned dimensions on all four sides of a rectangular plot and writes a readable &#x27;Area: ... sq.m&#x27; label in the middle along the long side.</p>
 <p class="meta">By: Vijay (vjspab)<br><span class="cmd">PLOTDIM</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/plotdim-plot-dimensions-and-area/">Download</a></div>
 </div><div class="card" data-card="dimensions">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-dimensions.svg" alt="Dimensions" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Dimensions</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/textoverride-dimension-text-override/">Dimension Text Override (TEXTOVERRIDE)</a></h3>
 <p>Sets or clears the text override of many dimensions at once, with short codes for common notes such as TYP, O.C. and THRU, or copies one over.</p>
@@ -335,28 +336,28 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/textoverride-dimension-text-override/">Download</a></div>
 </div></div></div><div data-group="drawing-and-editing"><h2 class="sec" style="margin-top:34px">Drawing &amp; Editing (4)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="Drawing &amp; Editing" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Drawing &amp; Editing</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/cgrd-easting-northing-coordinate-grid/">Coordinate Grid with E/N Labels (CGRD)</a></h3>
 <p>Draws a coordinate grid over a picked area at a given spacing and labels the lines with &quot;E&quot; (Easting) values at the bottom and &quot;N&quot; (Northing) at left.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">CGRD</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/cgrd-easting-northing-coordinate-grid/">Download</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="Drawing &amp; Editing" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Drawing &amp; Editing</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/chm-chainage-marks-along-alignment/">Mark Chainages Along Alignment</a></h3>
 <p>CHM walks along a selected alignment at a fixed interval, drawing a perpendicular tick at each station and a chainage label with a set prefix and suffix.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">CHM</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/chm-chainage-marks-along-alignment/">Download</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="Drawing &amp; Editing" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Drawing &amp; Editing</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/library/pointsin-survey-points-importer/">Survey Points Importer (POINTSIN)</a></h3>
 <p>Reads a PNEZD/PENZD point file and places an attributed point block (number, description, elevation), a symbol block and a 3D point at each survey point.</p>
 <p class="meta">By: Thomas Gail Haws<br><span class="cmd">INSPT</span> <span class="cmd">POINTSIN</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pointsin-survey-points-importer/">Download</a></div>
 </div><div class="card" data-card="drawing-and-editing">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-drawing-and-editing.svg" alt="Drawing &amp; Editing" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Drawing &amp; Editing</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/trimp-break-gap-at-crossing-line/">Break Gap at Cutting Line (TRIMP)</a></h3>
 <p>Breaks selected lines where they cross a picked cutting line, leaving an equal gap on both sides, so crossing lines can be shown as interrupted.</p>
@@ -364,7 +365,7 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/trimp-break-gap-at-crossing-line/">Download</a></div>
 </div></div></div><div data-group="electrical-design"><h2 class="sec" style="margin-top:34px">Electrical Design (1)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="electrical-design">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 19h16M12 5v14M8 5v4m8-4v4M8 19v-4m8 4v-4"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-electrical-design.svg" alt="Electrical Design" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Electrical Design</span><span class="badge free">Apache-2.0</span></div>
 <h3><a href="/library/tagdevices-fire-alarm-device-tags/">Fire Alarm Device Tagger (TAGDEVICES)</a></h3>
 <p>Writes tags such as L1/SD-1-GF under fire alarm device blocks, taking the device type from the block name and adding loop, running number and floor.</p>
@@ -372,35 +373,35 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/tagdevices-fire-alarm-device-tags/">Download</a></div>
 </div></div></div><div data-group="layer-tools"><h2 class="sec" style="margin-top:34px">Layer Tools (5)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="Layer Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Layer Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/flatlay-move-to-one-layer-keep-appearance/">FlattenLayer (FLATLAY)</a></h3>
 <p>Moves selected objects to one layer and keeps their look by first writing ByLayer color, linetype, lineweight and transparency onto each object.</p>
 <p class="meta">By: zenius (zxzenius)<br><span class="cmd">flatlay</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/flatlay-move-to-one-layer-keep-appearance/">Download</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="Layer Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Layer Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/layaiacreateall-aia-ncs-layers/">AG Layers AIA v5 (AIA/NCS standard layers)</a></h3>
 <p>Creates or deletes about 1,450 US AIA/NCS v5 standard layers with colors, linetypes and descriptions, for every discipline or chosen discipline codes.</p>
 <p class="meta">By: Arthur Ganem (LetsBIMtogether)<br><span class="cmd">LayAIAcreateAll</span> <span class="cmd">LayAIAcreateOnly</span> <span class="cmd">LayAIAdeleteAll</span> <span class="cmd">+1</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/layaiacreateall-aia-ncs-layers/">Download</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="Layer Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Layer Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/laycl-layer-color-legend/">Layer Color Legend Generator</a></h3>
 <p>LAYCL draws an alphabetical legend of every layer in the drawing: a line on each layer, followed by the layer name, its colour number and its description.</p>
 <p class="meta">By: Arthur Ganem (LetsBIMtogether)<br><span class="cmd">LayCL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/laycl-layer-color-legend/">Download</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="Layer Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Layer Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ldel-delete-all-on-layer/">Delete Everything on a Layer</a></h3>
 <p>LDEL erases every object on the layer of a picked object after a Y/N confirmation; it refuses locked layers and keeps the layer itself.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">LDEL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ldel-delete-all-on-layer/">Download</a></div>
 </div><div class="card" data-card="layer-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-layer-tools.svg" alt="Layer Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Layer Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/lo-lf-ll-layer-control-with-history/">Layer Control (LO, OL, LF, FL, LL, LU)</a></h3>
 <p>LO, LF and LL turn off, freeze or lock the layers of selected objects; OL, FL and LU reverse those changes step by step, latest set first.</p>
@@ -408,112 +409,112 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/lo-lf-ll-layer-control-with-history/">Download</a></div>
 </div></div></div><div data-group="measuring-and-totals"><h2 class="sec" style="margin-top:34px">Measuring &amp; Totals (16)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/aru-area-in-six-units/">Display Area in Units (ARU)</a></h3>
 <p>ARU reports a closed polyline&#x27;s area in square meters, square inches, square feet, square yards, acres and hectares, and labels it in m².</p>
 <p class="meta">By: BGol Community<br><span class="cmd">ARU</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/aru-area-in-six-units/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/bdtbl-bd-bearing-distance-table/">Bearings and Distances Table (BDTBL, BD)</a></h3>
 <p>BDTBL lists each segment of a polyline with its surveyor bearing (N 12°34&#x27;56&quot; E) and length in a real AutoCAD table; BD labels a single line.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">BD</span> <span class="cmd">BDTBL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/bdtbl-bd-bearing-distance-table/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/elvd-interpolate-levels-between-texts/">Interpolate Levels Between Two Texts (ELVD)</a></h3>
 <p>Places linearly interpolated level texts at a fixed spacing along the straight line between two existing level texts picked in the drawing.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">ELVD</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/elvd-interpolate-levels-between-texts/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/library/geotables-curve-line-point-tables/">Curve, Line and Point Tables (GEOTABLES)</a></h3>
 <p>Labels arcs, lines or their endpoints as C1, L1, P1 and builds curve, line and point tables with radius, length, bearing and coordinates.</p>
 <p class="meta">By: Thomas Gail Haws<br><span class="cmd">CRVS-GT</span> <span class="cmd">CRVS-GTARCSLINES</span> <span class="cmd">CRVS-GTPOINTS</span> <span class="cmd">+6</span></p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/geotables-curve-line-point-tables/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/kl-count-and-total-length/">KL - Count &amp; Total Length</a></h3>
 <p>KL lists the length of each selected line, polyline and spline on the command line and shows the object count and total length in an alert box.</p>
 <p class="meta">By: Zaid Serieh (ZUS KILLER)<br><span class="cmd">KL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/kl-count-and-total-length/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/labelacres-area-label-in-acres/">Label Area in Acres (LABELACRES)</a></h3>
 <p>Calculates the area of selected closed polylines, hatches, circles, ellipses and regions in acres and places a label like &quot;2.3 AC&quot; in the middle of each.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">LABELACRES</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/labelacres-area-label-in-acres/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/maar-label-and-total-polygon-areas/">Label and Total Polygon Areas (MAAR)</a></h3>
 <p>Writes the area of each selected polyline as a text label inside it and prints the total area of all selected polylines on the command line.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">MAAR</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/maar-label-and-total-polygon-areas/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/mcarea-cadastral-area-label-at-centroid/">Cadastral Area Label (MCAREA)</a></h3>
 <p>Calculates the area of a closed polyline and writes it as MTEXT at the polygon&#x27;s true centroid, with an option that rounds coordinates to 2 decimals first.</p>
 <p class="meta">By: Ronny García Guzmán<br><span class="cmd">MCAREA</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/mcarea-cadastral-area-label-at-centroid/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/mctable-coordinate-bearing-table/">Coordinate and Bearing Table</a></h3>
 <p>MCTABLE builds a vertex coordinate table and a bearing and distance table from a closed polyline, and marks each vertex with a circle and a number label.</p>
 <p class="meta">By: Ronny García Guzmán<br><span class="cmd">MCTABLE</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/mctable-coordinate-bearing-table/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ne-zl-coordinate-elevation-labels/">Northing/Easting and Elevation Labels (NE, ZL)</a></h3>
 <p>Two labeling commands: NE writes northing and easting at picked points as two-line MText, and ZL writes the elevation of picked 3D points as text.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">NE</span> <span class="cmd">ZL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ne-zl-coordinate-elevation-labels/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/pips-pipe-slope-from-invert-levels/">Pipe Slope from Invert Levels</a></h3>
 <p>PIPS takes two points and their invert levels, reports pipe length, fall and slope as 1:X, percent and degrees, warns on adverse grade and adds a label.</p>
 <p class="meta">By: CivilTechSource (AutoCAD Lisps 4 All)<br><span class="cmd">Pips</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pips-pipe-slope-from-invert-levels/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/plen-length-totals-by-layer/">Length Totals by Layer (PLEN)</a></h3>
 <p>Totals the lengths of selected lines and polylines layer by layer and writes the per-layer sums and a grand total as text in the drawing.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PLEN</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/plen-length-totals-by-layer/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/slp-slope-label-between-points/">Slope Between Two Points</a></h3>
 <p>SLP computes the slope between two picked 3D points from their elevation difference over horizontal distance and labels it at the midpoint.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">SLP</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/slp-slope-label-between-points/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/tarea-area-label-square-metres/">Area Label in Square Metres (TAREA)</a></h3>
 <p>Labels the area of picked closed polylines in square metres, converted from the drawing units, with a live preview of the label before placing it.</p>
 <p class="meta">By: ddddo<br><span class="cmd">TAREA</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/tarea-area-label-square-metres/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/tlen-total-length-of-curves/">Total Length (TLEN)</a></h3>
 <p>Adds up the true length of selected lines, polylines, arcs, circles, ellipses and splines, and prints the total in drawing units and in miles.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">TLEN</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/tlen-total-length-of-curves/">Download</a></div>
 </div><div class="card" data-card="measuring-and-totals">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-measuring-and-totals.svg" alt="Measuring &amp; Totals" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Measuring &amp; Totals</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/totalarea-sum-closed-areas/">Total Area</a></h3>
 <p>TOTALAREA adds up the areas of selected closed polylines, hatches, circles, ellipses and regions and reports the count and total at the command line.</p>
@@ -521,21 +522,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/totalarea-sum-closed-areas/">Download</a></div>
 </div></div></div><div data-group="other"><h2 class="sec" style="margin-top:34px">Other Tools (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="Other Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Other Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/bak-timestamped-drawing-backup/">Timestamped Backup Copy</a></h3>
 <p>BAK writes a date- and time-stamped copy of the saved DWG file into a bak subfolder next to the drawing, giving you quick manual version backups.</p>
 <p class="meta">By: Jacob Dein<br><span class="cmd">BAK</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/bak-timestamped-drawing-backup/">Download</a></div>
 </div><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="Other Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Other Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/t2z-point-z-from-nearest-text/">Point Z from Nearest Text (T2Z)</a></h3>
 <p>Sets the Z value of selected points or blocks to the number in the nearest text and adds a small check label that shows each new elevation.</p>
 <p class="meta">By: CivilTechSource (AutoCAD Lisps 4 All)<br><span class="cmd">T2Z</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/t2z-point-z-from-nearest-text/">Download</a></div>
 </div><div class="card" data-card="other">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-other.svg" alt="Other Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Other Tools</span><span class="badge free">GPL-3.0-or-later</span></div>
 <h3><a href="/library/turn-vehicle-turning-path-tracker/">Turning Path Tracker (TURN)</a></h3>
 <p>TURN is a free swept-path tool: it follows a polyline course with a vehicle and draws tire paths, body outlines at intervals and the swept envelope.</p>
@@ -543,21 +544,21 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/turn-vehicle-turning-path-tracker/">Download</a></div>
 </div></div></div><div data-group="plotting"><h2 class="sec" style="margin-top:34px">Plotting (3)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="Plotting" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Plotting</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/library/batchplot-rectangles-to-pdfs/">BATCHPLOT</a></h3>
 <p>BATCHPLOT plots every rectangle on the batchplot layer in model space to its own A3 PDF, saving the files numbered in a new folder.</p>
 <p class="meta">By: Piotr Iwanicki<br><span class="cmd">batchplot</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/batchplot-rectangles-to-pdfs/">Download</a></div>
 </div><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="Plotting" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Plotting</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/plt-publish-all-layouts-to-pdf/">Plot All Layouts to PDF (PLT)</a></h3>
 <p>PLT publishes every paper-space layout in the drawing, sorted by name, to one multi-page PDF saved next to the DWG under the same name.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">PLT</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/plt-publish-all-layouts-to-pdf/">Download</a></div>
 </div><div class="card" data-card="plotting">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-plotting.svg" alt="Plotting" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Plotting</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/updatelayouts-rename-layouts-from-title-block/">Rename Layouts from Title Block Attributes</a></h3>
 <p>UPDATELAYOUTS renames each layout tab to the sheet number and title read from attributes of the title block placed on that layout, for one or all layouts.</p>
@@ -565,28 +566,28 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/updatelayouts-rename-layouts-from-title-block/">Download</a></div>
 </div></div></div><div data-group="polyline-tools"><h2 class="sec" style="margin-top:34px">Polyline Tools (4)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="Polyline Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Polyline Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/dbof-double-sided-polyline-offset/">Double-Sided Polyline Offset</a></h3>
 <p>DBOF offsets selected polylines to both sides in one pass, with separate right and left distances, so road edges come straight from centerlines.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">DBOF</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/dbof-double-sided-polyline-offset/">Download</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="Polyline Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Polyline Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/gapc-find-open-polylines/">Find Open Polylines</a></h3>
 <p>GAPC finds selected polylines that are not flagged as closed and marks each start point with a circle, a quick check before area takes or hatching.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">GAPC</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/gapc-find-open-polylines/">Download</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="Polyline Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Polyline Tools</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/library/lineshell-offset-close-hatch/">LineShell</a></h3>
 <p>LINESHELL offsets centerlines to both sides, closes the ends, joins them into a closed polyline, can hatch it and can make a block of the result.</p>
 <p class="meta">By: Franklin Rodriguez<br><span class="cmd">LineShell</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/lineshell-offset-close-hatch/">Download</a></div>
 </div><div class="card" data-card="polyline-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-polyline-tools.svg" alt="Polyline Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Polyline Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/mcsubdiv-parcel-subdivision-by-area/">Parcel Subdivision by Area (MCSUBDIV)</a></h3>
 <p>Splits a closed straight-sided parcel into equal-area lots, or into a lot of a given area or percentage plus the rest, using parallel or fan cuts.</p>
@@ -594,112 +595,112 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/mcsubdiv-parcel-subdivision-by-area/">Download</a></div>
 </div></div></div><div data-group="text-tools"><h2 class="sec" style="margin-top:34px">Text Tools (16)</h2>
 <div class="grid" style="margin-top:16px"><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/ctextall-copy-text-to-many/">Copy Text to Many</a></h3>
 <p>CTEXTALL applies one string, typed or copied from a source object, to many TEXT, MTEXT, attribute, dimension and multileader objects picked one by one.</p>
 <p class="meta">By: Fauzan Alfi<br><span class="cmd">CTEXTALL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ctextall-copy-text-to-many/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/cth-scaletxt-text-height/">Change / Scale Text Height (CTH, SCALETXT)</a></h3>
 <p>CTH gives all selected texts one fixed height, while SCALETXT multiplies each text&#x27;s current height by a factor; the texts do not move.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">CTH</span> <span class="cmd">SCALETXT</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/cth-scaletxt-text-height/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/m2tx-mtext-to-single-line-text/">MText to Single-Line Text (M2TX)</a></h3>
 <p>Turns each selected MText into one single-line TEXT, joining its paragraphs into a single line, and deletes the original MText objects.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">M2TX</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/m2tx-mtext-to-single-line-text/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/nscl-math-on-numeric-text/">Batch Numeric Text Calculator (NSCL)</a></h3>
 <p>NSCL multiplies, divides, adds to or subtracts from the value of selected numeric texts and writes the result back in place with 4 decimals.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">NSCL</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/nscl-math-on-numeric-text/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">GPL-3.0</span></div>
 <h3><a href="/library/ny-circled-sequential-numbers/">Sıralı Numara (NY)</a></h3>
 <p>NY draws a circle with the next sequential number centered inside at each point you click; start number, increment and circle radius are adjustable.</p>
 <p class="meta">By: Mesut Akcan<br><span class="cmd">NY</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/ny-circled-sequential-numbers/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/pdec-text-decimal-places/">Set Decimal Places of Numeric Text</a></h3>
 <p>PDEC rewrites the value of selected numeric TEXT objects to a fixed 1 to 4 decimal places, giving elevation and coordinate labels one consistent format.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PDEC</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/pdec-text-decimal-places/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/plotnum-number-plots-along-guide-line/">Plot Numbering Along a Guide Line (PLOTNUM)</a></h3>
 <p>Numbers closed plot or room polygons with prefixed labels such as L01, L02 in the order a hand-drawn open guide polyline passes through them.</p>
 <p class="meta">By: Vijay (vjspab)<br><span class="cmd">PlotNum</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/plotnum-number-plots-along-guide-line/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/psfx-text-prefix-suffix/">Append Prefix, Suffix (PSFX)</a></h3>
 <p>PSFX adds the same prefix and/or suffix to every selected single-line text in one pass, handy for labeling levels or adding units to values.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">PSFX</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/psfx-text-prefix-suffix/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/rndv-round-numeric-text-to-increment/">Round Numeric Text (RNDV)</a></h3>
 <p>Rounds the value of selected numeric TEXT objects to the nearest multiple of a step such as 0.005 and writes the result back with three decimals.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">RNDV</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/rndv-round-numeric-text-to-increment/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/sltc-select-text-by-pattern/">Select Text by Pattern (SLTC)</a></h3>
 <p>Finds every single-line TEXT whose content starts with, ends with or contains a given string and leaves the matches selected for editing.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">SLTC</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/sltc-select-text-by-pattern/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/snck-missing-duplicate-number-check/">Find Missing/Duplicate Numbers (SNCK)</a></h3>
 <p>Scans selected number labels, lists the numbers missing between the lowest and highest value and those used twice, and marks the repeated labels.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">SNCK</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/snck-missing-duplicate-number-check/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/t2m-text-to-mtext/">TEXT to MTEXT</a></h3>
 <p>T2M converts each selected single-line TEXT into its own MTEXT with the same string, height, style and rotation, then deletes the original TEXT.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">T2M</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/t2m-text-to-mtext/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/tfrm-box-around-text/">Box around a Text (TFRM)</a></h3>
 <p>TFRM draws a closed rectangular polyline around each selected TEXT or MTEXT, sized to that text&#x27;s own extents plus a small margin.</p>
 <p class="meta">By: BGol Community<br><span class="cmd">TFRM</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/tfrm-box-around-text/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/titlecase-makeupper-makelower-text-case/">Text Case Tools (TITLECASE, MAKEUPPER, MAKELOWER)</a></h3>
 <p>Three commands that change selected text to Title Case, UPPERCASE or lowercase while keeping MText formatting codes such as fonts and line breaks.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">MAKELOWER</span> <span class="cmd">MAKEUPPER</span> <span class="cmd">TITLECASE</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/titlecase-makeupper-makelower-text-case/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/trot-flip-upside-down-text/">Make Text Right-Side Up (TROT)</a></h3>
 <p>Finds upside-down TEXT, MTEXT and ATTDEF objects (rotation between 90° and 270°) in a selection and turns them 180° so they read left to right.</p>
 <p class="meta">By: Michael Flynn<br><span class="cmd">TROT</span> </p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/library/trot-flip-upside-down-text/">Download</a></div>
 </div><div class="card" data-card="text-tools">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><img src="/assets/covers/lib-text-tools.svg" alt="Text Tools" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">Text Tools</span><span class="badge free">MIT</span></div>
 <h3><a href="/library/txsw-swap-two-texts/">Interchange Texts (TXSW)</a></h3>
 <p>TXSW exchanges the content of two picked TEXT or MTEXT objects while their position, height, layer and rotation stay exactly as they were.</p>
