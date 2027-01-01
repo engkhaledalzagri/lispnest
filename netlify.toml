@@ -1,7 +1,9 @@
 [build]
   publish = "."
+  command = "curl -fsSL -o /tmp/downloads.zip https://github.com/engkhaledalzagri/lispnest/releases/download/downloads-v1/cadlisps-downloads.zip && unzip -o /tmp/downloads.zip -d downloads"
 
 [[headers]]
   for = "/ads.txt"
   [headers.values]
-    Content-Type = "text/plain"
+    Content-Type = "text/plain; charset=UTF-8"
+    X-Content-Type-Options = "nosniff"
