@@ -1,6 +1,6 @@
 ;;; =====================================================================
 ;;; TextFindReplace.lsp - Find and replace in TEXT / MTEXT objects
-;;; LispNest free AutoLISP utility, compatible with AutoCAD software
+;;; CAD Lisp free AutoLISP utility, compatible with AutoCAD software
 ;;; (AutoCAD 2018 or later, Windows). Not affiliated with Autodesk.
 ;;; Version : 1.0.0
 ;;; Command : TFR

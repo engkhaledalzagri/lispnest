@@ -1,6 +1,6 @@
 ;;; =====================================================================
 ;;; LayerIsolate.lsp - Isolate layers of selected objects, then restore
-;;; LispNest free AutoLISP utility | AutoCAD 2018+ (Windows)
+;;; CAD Lisp free AutoLISP utility | AutoCAD 2018+ (Windows)
 ;;; Version : 1.0.0
 ;;; Version : 1.0.0
 ;;; Commands: LISO   - select objects; every layer NOT used by the

@@ -1,6 +1,6 @@
 ;;; =====================================================================
 ;;; BlockCounter.lsp - Count block references by name
-;;; LispNest free AutoLISP utility | AutoCAD 2018+ (Windows)
+;;; CAD Lisp free AutoLISP utility | AutoCAD 2018+ (Windows)
 ;;; Version : 1.0.0
 ;;; Command : BCNT
 ;;; Usage   : Type BCNT, then choose All (whole current space) or

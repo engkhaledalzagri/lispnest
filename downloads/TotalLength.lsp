@@ -1,6 +1,6 @@
 ;;; =====================================================================
 ;;; TotalLength.lsp - Sum the lengths of selected curves
-;;; LispNest free AutoLISP utility | AutoCAD 2018+ (Windows)
+;;; CAD Lisp free AutoLISP utility | AutoCAD 2018+ (Windows)
 ;;; Version : 1.0.0
 ;;; Command : TLEN
 ;;; Usage   : Type TLEN, select lines / polylines / arcs / circles /
