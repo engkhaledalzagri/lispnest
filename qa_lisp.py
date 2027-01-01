@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QA checks for LispNest AutoLISP downloads + logic unit tests.
+"""QA checks for CAD Lisp AutoLISP downloads + logic unit tests.
 
 Checks every .lsp in downloads/ for:
   - pure ASCII
@@ -13,6 +13,10 @@ Also runs Python simulations of the routines' core logic:
   - area label formatting      (12.5 -> "A = 12.50 m2")
   - find/replace counting      (case-sensitive, non-overlapping)
   - closed-flag bit math       (DXF group 70, bit 1)
+  - total area summation       (12 + 6 = 18.00 m2)
+  - NumInc label sequence      (prefix/number/suffix with step)
+  - CoordExport CSV formatting (XY vs YX header and column order)
+  - DimAudit manual-override predicate (group 1 text)
 
 Exit code 0 only if every file passes every check and all tests pass.
 """
@@ -115,6 +119,35 @@ def close_flags(flags):
     return flags | 1
 
 
+def total_area(areas):
+    """Mirror c:TAREA summation and report formatting."""
+    return "Total area = %.2f m2" % sum(areas)
+
+
+def numinc_labels(prefix, start, suffix, step, count):
+    """Mirror numinc:label sequence: label, then number += step."""
+    return ["%s%d%s" % (prefix, start + i * step, suffix)
+            for i in range(count)]
+
+
+def coorx_header(convention):
+    """Mirror coorx:header."""
+    return "Point,Y,X" if convention == "YX" else "Point,X,Y"
+
+
+def coorx_row(name, pt, convention):
+    """Mirror coorx:row: XY = X first as picked, YX swaps columns."""
+    x, y = pt
+    if convention == "YX":
+        return "%s,%.3f,%.3f" % (name, y, x)
+    return "%s,%.3f,%.3f" % (name, x, y)
+
+
+def dim_manual_p(txt):
+    """Mirror dimaudit:manual-p: group 1 present, non-empty, not '<>'."""
+    return txt is not None and txt != "" and txt != "<>"
+
+
 def logic_tests():
     tests = []
 
@@ -142,6 +175,32 @@ def logic_tests():
     t("close 0 -> 1", close_flags(0), 1)
     t("close 128 -> 129 keeps plinegen", close_flags(128), 129)
     t("close 1 -> 1 idempotent", close_flags(1), 1)
+
+    t("total area 12+6", total_area([12.0, 6.0]), "Total area = 18.00 m2")
+    t("total area single", total_area([12.5]), "Total area = 12.50 m2")
+    t("total area empty", total_area([]), "Total area = 0.00 m2")
+
+    t("numinc plain", numinc_labels("", 1, "", 1, 3), ["1", "2", "3"])
+    t("numinc prefix/suffix",
+      numinc_labels("D-", 101, "A", 1, 3), ["D-101A", "D-102A", "D-103A"])
+    t("numinc step 5", numinc_labels("P", 0, "", 5, 3),
+      ["P0", "P5", "P10"])
+    t("numinc negative step", numinc_labels("", 10, "", -2, 3),
+      ["10", "8", "6"])
+
+    t("csv header XY", coorx_header("XY"), "Point,X,Y")
+    t("csv header YX", coorx_header("YX"), "Point,Y,X")
+    t("csv row XY", coorx_row("P1", (123.4567, 78.9), "XY"),
+      "P1,123.457,78.900")
+    t("csv row YX swapped", coorx_row("P1", (123.4567, 78.9), "YX"),
+      "P1,78.900,123.457")
+    t("csv row negative", coorx_row("P2", (-4.735, -2.597), "XY"),
+      "P2,-4.735,-2.597")
+
+    t("dim override empty", dim_manual_p(""), False)
+    t("dim override placeholder", dim_manual_p("<>"), False)
+    t("dim override manual", dim_manual_p("3500"), True)
+    t("dim override absent", dim_manual_p(None), False)
     return tests
 
 
