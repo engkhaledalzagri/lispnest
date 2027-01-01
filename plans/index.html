@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -119,19 +120,19 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <p class="sub">Editable floor plans and design services with clean layers and dimensions, ready to adapt with your local engineer.</p>
 <p><a class="pill" href="/plans/free/">Free section</a><a class="pill" href="/plans/premium/">Premium section</a></p>
 <div class="grid"><div class="card" data-card="plans free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><a href="/product/sample-villa-plan/"><img src="/assets/covers/sample-villa-plan.webp" alt="Sample Villa Floor Plan — Free DXF" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge free">Free</span><span class="cmd">DXF, metres</span></div>
 <h3><a href="/product/sample-villa-plan/">Sample Villa Floor Plan — Free DXF</a></h3>
 <p>A clean generic single-storey villa plan, about 12 × 10 m: living, kitchen, two bedrooms, bath and WC, with door swings, windows, dimensions and north arrow. A free sample for study and layout reference.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/sample-villa-plan/">Download</a></div>
 </div><div class="card" data-card="plans premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><a href="/product/villa-plans-collection/"><img src="/assets/covers/villa-plans-collection.webp" alt="Villa Plans Collection — Editable DXF/DWG" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge premium">Premium</span><span class="cmd">DXF / DWG</span></div>
 <h3><a href="/product/villa-plans-collection/">Villa Plans Collection — Editable DXF/DWG</a></h3>
 <p>A collection of editable villa floor plans in several sizes and layouts, with clean layers and dimensions, ready to adapt to your land and local requirements with a licensed engineer.</p>
 <div class="row"><span class="price">$39</span><a class="btn blue small" href="/product/villa-plans-collection/">View details</a></div>
 </div><div class="card" data-card="plans premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><a href="/product/custom-plan-service/"><img src="/assets/covers/custom-plan-service.webp" alt="Custom Floor Plan Design Service" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge premium">Premium</span><span class="cmd">Design service</span></div>
 <h3><a href="/product/custom-plan-service/">Custom Floor Plan Design Service</a></h3>
 <p>Send your plot dimensions, orientation, required rooms and local constraints, and receive an original editable floor plan designed for your land, with dimensions and a revision round.</p>

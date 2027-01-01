@@ -60,6 +60,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -79,7 +80,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -122,109 +123,109 @@ footer.site h4{color:#fff;margin:0 0 12px}
 <button class="on" data-f="all">All</button><button data-f="free">Free</button><button data-f="premium">Premium</button>
 <button data-f="lisp">LISP</button><button data-f="blocks">Blocks</button><button data-f="plans">Plans</button></div>
 <div class="grid"><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><a href="/product/dimmaster/"><img src="/assets/covers/dimmaster.webp" alt="DimMaster — Dimension Control for AutoCAD Software" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">KDIM</span></div>
 <h3><a href="/product/dimmaster/">DimMaster — Dimension Control for AutoCAD Software</a></h3>
 <p>Select any part of a plan; DimMaster takes only its dimensions, then apply or create a dimension style, move or create a layer, scale for printing, set decimals, delete with confirmation, or select only.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/dimmaster/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><a href="/product/total-length/"><img src="/assets/covers/total-length.webp" alt="TotalLength — Sum of Selected Lengths" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">TLEN</span></div>
 <h3><a href="/product/total-length/">TotalLength — Sum of Selected Lengths</a></h3>
 <p>Adds up the lengths of selected lines, polylines, arcs, circles, ellipses and splines and reports the total with a per-type breakdown. Read-only: nothing in the drawing changes.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/total-length/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/><circle cx="18" cy="19" r="2"/></svg></div>
+<div class="cover"><a href="/product/block-counter/"><img src="/assets/covers/block-counter.webp" alt="BlockCounter — Count Blocks by Name" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">BCNT</span></div>
 <h3><a href="/product/block-counter/">BlockCounter — Count Blocks by Name</a></h3>
 <p>Counts block references in your selection or the whole current space, grouped by block name and sorted by quantity. Dynamic blocks are counted by their effective name.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/block-counter/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="cover"><a href="/product/layer-isolate/"><img src="/assets/covers/layer-isolate.webp" alt="LayerIsolate — Isolate and Restore Layers" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">LISO / LISOFF</span></div>
 <h3><a href="/product/layer-isolate/">LayerIsolate — Isolate and Restore Layers</a></h3>
 <p>Isolate the layers of selected objects with one command, then restore every layer exactly as it was — on/off, freeze state and current layer included.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/layer-isolate/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><a href="/product/text-case/"><img src="/assets/covers/text-case.webp" alt="TextCase — Upper, Lower and Title Case" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">TCASE</span></div>
 <h3><a href="/product/text-case/">TextCase — Upper, Lower and Title Case</a></h3>
 <p>Convert selected TEXT and MTEXT to UPPER, lower or Title Case in one pass. Formatted MTEXT is skipped and reported so its formatting can never break.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/text-case/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><a href="/product/area-label/"><img src="/assets/covers/area-label.webp" alt="AreaLabel — Label Closed Areas in Square Metres" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">ALAB</span></div>
 <h3><a href="/product/area-label/">AreaLabel — Label Closed Areas in Square Metres</a></h3>
 <p>Pick a closed polyline, circle, ellipse or hatch and place an area label such as A = 12.00 m2, with an optional perimeter line. Tested in AutoCAD 2026 on a 4 x 3 m rectangle: area 12.00 m2, perimeter 14.00 m.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/area-label/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9v3m4-3v3m4-3v3m4-3v3"/></svg></div>
+<div class="cover"><a href="/product/coord-label/"><img src="/assets/covers/coord-label.webp" alt="CoordLabel — Label Point Coordinates with a Leader" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">XYLAB</span></div>
 <h3><a href="/product/coord-label/">CoordLabel — Label Point Coordinates with a Leader</a></h3>
 <p>Click any point and place a leader label showing its X and Y coordinates to three decimals, for setting-out, grid references and survey points. Tested in AutoCAD 2026.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/coord-label/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V4h14v2M12 4v16m-3 0h6"/></svg></div>
+<div class="cover"><a href="/product/text-find-replace/"><img src="/assets/covers/text-find-replace.webp" alt="TextFindReplace — Find and Replace in All Drawing Text" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">TFR</span></div>
 <h3><a href="/product/text-find-replace/">TextFindReplace — Find and Replace in All Drawing Text</a></h3>
 <p>Replace a word or phrase across selected TEXT and MTEXT, or the whole current space, with a changed/skipped report. Formatted MTEXT is skipped to protect its formatting. Tested in AutoCAD 2026.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/text-find-replace/">Download</a></div>
 </div><div class="card" data-card="lisp free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><a href="/product/poly-close/"><img src="/assets/covers/poly-close.webp" alt="PolyClose — Close Open Polylines in Bulk" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge free">Free</span><span class="cmd">PCLOSE</span></div>
 <h3><a href="/product/poly-close/">PolyClose — Close Open Polylines in Bulk</a></h3>
 <p>Close every open LWPOLYLINE in your selection or the whole current space before area and quantity work, with an already-closed and skipped report. Tested in AutoCAD 2026.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/poly-close/">Download</a></div>
 </div><div class="card" data-card="lisp premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20v-4m12 4v-4M6 16l4-3 4 3 4-3" stroke-width="1.6"/></svg></div>
+<div class="cover"><a href="/product/dimmaster-pro/"><img src="/assets/covers/dimmaster-pro.webp" alt="DimMaster Pro — Print-Scale Calculator and Dimension Audit" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge premium">Premium</span><span class="cmd">KDIMPRO</span></div>
 <h3><a href="/product/dimmaster-pro/">DimMaster Pro — Print-Scale Calculator and Dimension Audit</a></h3>
 <p>The professional edition: automatic print-scale calculation from plot scale and paper text height, saved presets, filtering by type/layer/style, manual-text audit with zoom-to-fix, and dimension-chain closure checking.</p>
 <div class="row"><span class="price">$19</span><a class="btn blue small" href="/product/dimmaster-pro/">View details</a></div>
 </div><div class="card" data-card="lisp premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 016 0v2M3 13h18"/></svg></div>
+<div class="cover"><a href="/product/autocad-toolkit-pro/"><img src="/assets/covers/autocad-toolkit-pro.webp" alt="AutoCAD Productivity Toolkit Pro" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge premium">Premium</span><span class="cmd">16 commands</span></div>
 <h3><a href="/product/autocad-toolkit-pro/">AutoCAD Productivity Toolkit Pro</a></h3>
 <p>A professional command toolkit for architectural drafting: drawing checks, layer discipline, walls, doors, windows, stairs, grids, room labels, schedules, counting, areas and plot preparation — one loaded file, sixteen commands.</p>
 <div class="row"><span class="price">$29</span><a class="btn blue small" href="/product/autocad-toolkit-pro/">View details</a></div>
 </div><div class="card" data-card="lisp premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div>
+<div class="cover"><a href="/product/quantity-takeoff-pro/"><img src="/assets/covers/quantity-takeoff-pro.webp" alt="Quantity Takeoff Assistant Pro" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">AutoLISP</span><span class="badge premium">Premium</span><span class="cmd">QTO</span></div>
 <h3><a href="/product/quantity-takeoff-pro/">Quantity Takeoff Assistant Pro</a></h3>
 <p>Measure closed boundaries, block counts and layer lengths inside AutoCAD software and export a structured takeoff table you can price in Excel — with source tracing and disorder warnings.</p>
 <div class="row"><span class="price">$24</span><a class="btn blue small" href="/product/quantity-takeoff-pro/">View details</a></div>
 </div><div class="card" data-card="blocks free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><a href="/product/blocks-essentials/"><img src="/assets/covers/blocks-essentials.webp" alt="Essential Architectural Blocks — Free DXF Library" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Blocks</span><span class="badge free">Free</span><span class="cmd">INSERT / DesignCenter</span></div>
 <h3><a href="/product/blocks-essentials/">Essential Architectural Blocks — Free DXF Library</a></h3>
 <p>Nine clean metric blocks in one DXF: door with swing, window, WC, washbasin, double bed, dining table for six, north arrow, section marker and grid bubble with attribute.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/blocks-essentials/">Download</a></div>
 </div><div class="card" data-card="blocks premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+<div class="cover"><a href="/product/architectural-blocks-mega/"><img src="/assets/covers/architectural-blocks-mega.webp" alt="Architectural Blocks Mega Pack" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Blocks</span><span class="badge premium">Premium</span><span class="cmd">DXF / DWG library</span></div>
 <h3><a href="/product/architectural-blocks-mega/">Architectural Blocks Mega Pack</a></h3>
 <p>A large organised library: doors, windows, kitchens, bathrooms, furniture, vehicles, people, trees, symbols and title-block elements, in metric units with consistent layers.</p>
 <div class="row"><span class="price">$14</span><a class="btn blue small" href="/product/architectural-blocks-mega/">View details</a></div>
 </div><div class="card" data-card="blocks premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 19h16M12 5v14M8 5v4m8-4v4M8 19v-4m8 4v-4"/></svg></div>
+<div class="cover"><a href="/product/structural-details-pack/"><img src="/assets/covers/structural-details-pack.webp" alt="Structural Details and Symbols Pack" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Blocks</span><span class="badge premium">Premium</span><span class="cmd">DXF / DWG library</span></div>
 <h3><a href="/product/structural-details-pack/">Structural Details and Symbols Pack</a></h3>
 <p>Reinforcement symbols, section markers, footing and column details, stair details and structural annotation blocks for execution drawings.</p>
 <div class="row"><span class="price">$19</span><a class="btn blue small" href="/product/structural-details-pack/">View details</a></div>
 </div><div class="card" data-card="plans free">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><a href="/product/sample-villa-plan/"><img src="/assets/covers/sample-villa-plan.webp" alt="Sample Villa Floor Plan — Free DXF" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge free">Free</span><span class="cmd">DXF, metres</span></div>
 <h3><a href="/product/sample-villa-plan/">Sample Villa Floor Plan — Free DXF</a></h3>
 <p>A clean generic single-storey villa plan, about 12 × 10 m: living, kitchen, two bedrooms, bath and WC, with door swings, windows, dimensions and north arrow. A free sample for study and layout reference.</p>
 <div class="row"><span class="price free">Free</span><a class="btn blue small" href="/product/sample-villa-plan/">Download</a></div>
 </div><div class="card" data-card="plans premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h8V4m0 8h8m-8 0v8"/></svg></div>
+<div class="cover"><a href="/product/villa-plans-collection/"><img src="/assets/covers/villa-plans-collection.webp" alt="Villa Plans Collection — Editable DXF/DWG" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge premium">Premium</span><span class="cmd">DXF / DWG</span></div>
 <h3><a href="/product/villa-plans-collection/">Villa Plans Collection — Editable DXF/DWG</a></h3>
 <p>A collection of editable villa floor plans in several sizes and layouts, with clean layers and dimensions, ready to adapt to your land and local requirements with a licensed engineer.</p>
 <div class="row"><span class="price">$39</span><a class="btn blue small" href="/product/villa-plans-collection/">View details</a></div>
 </div><div class="card" data-card="plans premium">
-<div class="cover"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z"/><path d="M14 7l3 3"/></svg></div>
+<div class="cover"><a href="/product/custom-plan-service/"><img src="/assets/covers/custom-plan-service.webp" alt="Custom Floor Plan Design Service" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">Plans</span><span class="badge premium">Premium</span><span class="cmd">Design service</span></div>
 <h3><a href="/product/custom-plan-service/">Custom Floor Plan Design Service</a></h3>
 <p>Send your plot dimensions, orientation, required rooms and local constraints, and receive an original editable floor plan designed for your land, with dimensions and a revision round.</p>
