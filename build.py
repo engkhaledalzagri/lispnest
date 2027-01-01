@@ -465,7 +465,7 @@ def lib_card(tool, lang):
     if len(cmds) > 3:
         cmd_html += f'<span class="cmd">+{len(cmds)-3}</span>'
     return f"""<div class="card" data-card="{tool['cat']}">
-<div class="cover">{icon(LIB_ICONS[tool['cat']])}</div>
+<div class="cover"><img src="/assets/covers/lib-{tool['cat']}.svg" alt="{esc(cat)}" loading="lazy" width="800" height="800"></div>
 <div class="row"><span class="badge cat">{esc(cat)}</span><span class="badge free">{esc(tool['license'])}</span></div>
 <h3><a href="{pre}/library/{tool['slug']}/">{esc(tool['title'])}</a></h3>
 <p>{esc(desc)}</p>
@@ -559,7 +559,7 @@ def build_library(lang):
         spec = "".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in spec_rows)
         body = f"""{crumbs([(t['home'], pre + '/'), (t['library'], pre + '/library/'), (tool['title'], None)])}
 <div class="wrap"><div class="prod">
-<div class="main"><div class="cover">{icon(LIB_ICONS[tool['cat']])}</div>
+<div class="main"><div class="cover"><img src="/assets/covers/lib-{tool['cat']}.svg" alt="{esc(cat)}" loading="lazy" width="800" height="800"></div>
 <h1>{esc(tool['title'])}</h1>
 <div class="row"><span class="badge cat">{esc(cat)}</span><span class="badge free">{esc(tool['license'])}</span></div>
 <h2>{h_what}</h2><p>{esc(desc_main)}</p>{other}
@@ -583,7 +583,7 @@ def build_library(lang):
         if lic_url:
             jsonld["license"] = lic_url
         emit(f"{pre}/library/{tool['slug']}/", tool["title"], desc_main[:160], body,
-             lang=lang, jsonld=jsonld)
+             lang=lang, jsonld=jsonld, og_image=f"{BASE}/assets/covers/lib-{tool['cat']}.svg")
 
 
 def esc(s): return html.escape(str(s), quote=True)
@@ -641,6 +641,7 @@ h1.sec,h2.sec{font-size:1.7rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(1,25,54,.06)}
 .card .cover{height:120px;border-radius:12px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center}
 .card .cover .ic{width:54px;height:54px}
+.card .cover{height:180px;overflow:hidden}.card .cover img,.prod .cover img{width:100%;height:100%;object-fit:cover;display:block}.post .cover{border-radius:14px;overflow:hidden;margin:18px 0}.post .cover img{width:100%;display:block}
 .card h3{margin:0;font-size:1.08rem;line-height:1.4}.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
 .badge{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .badge.free{background:var(--mint);color:#0b4f3a}.badge.premium{background:var(--amber);color:var(--navy)}.badge.cat{background:#e6f0fa;color:var(--blue)}
@@ -660,7 +661,7 @@ article.post h2{margin-top:28px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:22px 0 0}
 .prod{display:grid;grid-template-columns:1fr 340px;gap:28px;margin:26px 0}
 .prod .main,.prod .side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.prod .cover{height:220px;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
+.prod .cover{height:340px;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#011936,#0d6463);color:var(--amber);display:grid;place-items:center;margin-bottom:20px}
 .prod .cover .ic{width:96px;height:96px}
 .side .price{font-size:2rem}
 .spec{width:100%;border-collapse:collapse;font-size:.95rem}.spec td{padding:8px 4px;border-bottom:1px solid var(--line)}.spec td:first-child{color:var(--muted);width:42%}
@@ -738,7 +739,7 @@ def counterpart(path, lang):
         return "/ar/" if path == "/" else "/ar" + path
     return "/" if path in ("/ar/", "/ar") else path[3:]
 
-def page(path, title, desc, body, lang="en", jsonld=None):
+def page(path, title, desc, body, lang="en", jsonld=None, og_image=None):
     t = UI[lang]; pre = prefix(lang)
     url = BASE + path
     en_url = BASE + (path if lang == "en" else counterpart(path, lang))
@@ -760,7 +761,7 @@ def page(path, title, desc, body, lang="en", jsonld=None):
 <meta property="og:title" content="{esc(title)} | CAD Lisp">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/assets/og-cover.svg">
+<meta property="og:image" content="{og_image or BASE + '/assets/og-cover.svg'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -808,7 +809,7 @@ def card(p, lang="en"):
     t = UI[lang]; pre = prefix(lang)
     cmd = f'<span class="cmd">{esc(p["command"])}</span>' if p.get("command") else ""
     return f"""<div class="card" data-card="{p['cat']} {p['tier']}">
-<div class="cover">{icon(p['icon'])}</div>
+<div class="cover"><a href="{pre}/product/{p['slug']}/"><img src="/assets/covers/{p['slug']}.webp" alt="{esc(pname(p, lang))}" loading="lazy" width="640" height="640"></a></div>
 <div class="row"><span class="badge cat">{(CATSHORT if lang=='en' else CATSHORT_AR)[p['cat']]}</span><span class="badge {p['tier']}">{t[p['tier']]}</span>{cmd}</div>
 <h3><a href="{pre}/product/{p['slug']}/">{esc(pname(p, lang))}</a></h3>
 <p>{esc(pshort(p, lang))}</p>
@@ -823,9 +824,9 @@ def write(path, content):
     return path
 
 URLS = []
-def emit(path, title, desc, body, lang="en", jsonld=None):
+def emit(path, title, desc, body, lang="en", jsonld=None, og_image=None):
     write(path.rstrip("/") + "/index.html" if path != "/" else "/index.html",
-          page(path, title, desc, body, lang=lang, jsonld=jsonld))
+          page(path, title, desc, body, lang=lang, jsonld=jsonld, og_image=og_image))
     URLS.append(path)
 
 def crumbs(items):
@@ -1204,7 +1205,7 @@ def build_lang(lang):
         home_title = "AutoLISP Routines, Blocks and Floor Plans Store"
         home_desc = "Download original free AutoLISP routines, metric AutoCAD block libraries and editable floor plans. Premium LISP add-ons, block packs and villa plans for engineers and drafters."
     art_cards = "".join(
-        f'<div class="card"><h3><a href="{pre}/blog/{a["slug"]}/">{esc(AR_ARTICLES[a["slug"]][0] if ar else a["title"])}</a></h3>'
+        f'<div class="card"><div class="cover"><a href="{pre}/blog/{a["slug"]}/"><img src="/assets/covers/{a["slug"]}.webp" alt="{esc(AR_ARTICLES[a["slug"]][0] if ar else a["title"])}" loading="lazy" width="640" height="640"></a></div><h3><a href="{pre}/blog/{a["slug"]}/">{esc(AR_ARTICLES[a["slug"]][0] if ar else a["title"])}</a></h3>'
         f'<p>{esc(AR_ARTICLES[a["slug"]][1] if ar else a["desc"])}</p>'
         f'<a href="{pre}/blog/{a["slug"]}/">{read}</a></div>' for a in ARTICLES[:3])
     body = f"""
@@ -1354,7 +1355,7 @@ def build_lang(lang):
         cat_title = CATS[p["cat"]][1] if ar else CATS[p["cat"]][0]
         body = f"""{crumbs([(t['home'], pre + '/'), (cat_title, f"{pre}/{p['cat']}/"), (name, None)])}
 <div class="wrap"><div class="prod">
-<div class="main"><div class="cover">{icon(p['icon'])}</div>
+<div class="main"><div class="cover"><img src="/assets/covers/{p['slug']}.webp" alt="{esc(name)}" width="640" height="640"></div>
 <h1>{esc(name)}</h1>
 <p>{esc(short)}</p>
 {other}
@@ -1377,9 +1378,10 @@ def build_lang(lang):
         emit(f"{pre}/product/{p['slug']}/", name, short, body, lang=lang,
              jsonld={"@context": "https://schema.org", "@type": "Product", "name": name,
                      "description": short, "brand": {"@type": "Brand", "name": "CAD Lisp"},
-                     "url": BASE + f"{pre}/product/{p['slug']}/", "inLanguage": lang,
+                     "url": BASE + f"{pre}/product/{p['slug']}/", "inLanguage": lang, "image": f"{BASE}/assets/covers/{p['slug']}.webp",
                      "offers": {"@type": "Offer", "price": str(p["price"]), "priceCurrency": "USD",
-                                "availability": "https://schema.org/InStock" if p["tier"] == "free" else "https://schema.org/PreOrder"}})
+                                "availability": "https://schema.org/InStock" if p["tier"] == "free" else "https://schema.org/PreOrder"}},
+             og_image=f"{BASE}/assets/covers/{p['slug']}.webp")
 
     # ---- blog ----
     if ar:
@@ -1389,7 +1391,7 @@ def build_lang(lang):
         blog_h1, blog_sub = "AutoCAD Tutorials", "Original, practical guides written from real drafting and engineering work: dimension styles, plot scales, blocks, layers and clean delivery."
         blog_title, blog_desc = "AutoCAD Tutorials and Guides", "Original tutorials on AutoLISP, dimension styles, plot scale text height, block libraries, layer standards and pre-delivery DWG checks."
     blog_cards = "".join(
-        f'<div class="card"><h3><a href="{pre}/blog/{a["slug"]}/">{esc(AR_ARTICLES[a["slug"]][0] if ar else a["title"])}</a></h3>'
+        f'<div class="card"><div class="cover"><a href="{pre}/blog/{a["slug"]}/"><img src="/assets/covers/{a["slug"]}.webp" alt="" loading="lazy" width="640" height="640"></a></div><h3><a href="{pre}/blog/{a["slug"]}/">{esc(AR_ARTICLES[a["slug"]][0] if ar else a["title"])}</a></h3>'
         f'<p>{esc(AR_ARTICLES[a["slug"]][1] if ar else a["desc"])}</p>'
         f'<a href="{pre}/blog/{a["slug"]}/">{read}</a></div>' for a in ARTICLES)
     body = f"""{crumbs([(t['home'], pre + '/'), (t['tutorials'], None)])}
@@ -1413,7 +1415,7 @@ def build_lang(lang):
         sum_html = f'<p class="ar">{esc(summary)}</p>' if summary else \
             f'<p class="ar" dir="rtl" lang="ar">{esc(a["ar"])}</p>'
         body = f"""{crumbs([(t['home'], pre + '/'), (t['tutorials'], pre + '/blog/'), (a_title, None)])}
-<div class="wrap"><article class="post"><h1>{esc(a_title)}</h1>
+<div class="wrap"><article class="post"><h1>{esc(a_title)}</h1><div class="cover"><img src="/assets/covers/{a['slug']}.webp" alt="{esc(a_title)}" width="640" height="640"></div>
 {sum_html}{content}
 {foot}
 </article></div>"""
@@ -1421,7 +1423,8 @@ def build_lang(lang):
              jsonld={"@context": "https://schema.org", "@type": "Article", "headline": a_title,
                      "description": a_desc, "author": {"@type": "Organization", "name": "CAD Lisp"},
                      "datePublished": TODAY, "inLanguage": lang,
-                     "mainEntityOfPage": BASE + f"{pre}/blog/{a['slug']}/"})
+                     "mainEntityOfPage": BASE + f"{pre}/blog/{a['slug']}/", "image": f"{BASE}/assets/covers/{a['slug']}.webp"},
+             og_image=f"{BASE}/assets/covers/{a['slug']}.webp")
 
     # ---- static pages ----
     if ar:
@@ -1550,7 +1553,16 @@ def build():
           '<text x="80" y="300" font-family="Arial" font-size="110" font-weight="bold" fill="#ffffff">CAD Lisp</text>'
           '<text x="84" y="380" font-family="Arial" font-size="44" fill="#C2EABD">AutoLISP Routines · Blocks · Floor Plans</text>'
           '<text x="84" y="460" font-family="monospace" font-size="36" fill="#F9DC5C">Command: KDIM</text></svg>')
-    write("/netlify.toml", '[build]\n  publish = "."\n\n[[headers]]\n  for = "/ads.txt"\n  [headers.values]\n    Content-Type = "text/plain"\n')
+    write("/netlify.toml", """[build]
+  publish = "."
+  command = "curl -fsSL -o /tmp/downloads.zip https://github.com/engkhaledalzagri/lispnest/releases/download/downloads-v1/cadlisps-downloads.zip && unzip -o /tmp/downloads.zip -d downloads && for f in assets/covers/*.webp.b64; do base64 -d \"$f\" > \"${f%.b64}\"; done"
+
+[[headers]]
+  for = "/ads.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=UTF-8"
+    X-Content-Type-Options = "nosniff"
+""")
     write("/README.md", f"""# CAD Lisp
 
 Bilingual (English/Arabic) AutoCAD resources store: original AutoLISP routines,
